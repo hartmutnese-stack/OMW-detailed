@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-11-29 01:30 UTC",
-  "generated_at": "2026-11-29T01:30:53Z",
-  "valid_until": "2026-11-29T04:00:53Z",
+  "timestamp": "2026-11-29 01:45 UTC",
+  "generated_at": "2026-11-29T01:45:36Z",
+  "valid_until": "2026-11-29T04:15:36Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.2,
+  "run_duration_seconds": 4.35,
   "symbol": "⛅",
   "composite_score": 31,
-  "composite_raw": 31.5,
-  "composite_weighted": 31.5,
+  "composite_raw": 31.2,
+  "composite_weighted": 31.2,
   "storm_floor": 30.75,
   "storm_floor_active": false,
   "storm_driver": null,
@@ -59,7 +59,8 @@
       "detail": "4/6 articles usable"
     },
     "cbp": {
-      "status": "OK"
+      "status": "CLOSED",
+      "detail": "Laredo feed reachable; no delay value"
     }
   },
   "transition": {
@@ -90,7 +91,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (-3.0% APR)."
+      "action": "Moderate derivatives bias (-5.7% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -113,12 +114,12 @@
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 28,
-      "btc_funding_apr": -3.0,
-      "btc_oi_mil": 2163.2,
-      "btc_24h_change_pct": -1.55,
-      "dvol_index": 54.8,
-      "funding_stress": 24,
+      "score": 29,
+      "btc_funding_apr": -5.7,
+      "btc_oi_mil": 2164.8,
+      "btc_24h_change_pct": -1.61,
+      "dvol_index": 54.7,
+      "funding_stress": 27,
       "dvol_stress": 33,
       "price_shock_stress": 0,
       "fallback": false,
@@ -150,11 +151,11 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 6,
+      "score": 1,
       "wiki_z": 0.08,
       "wiki_articles_ok": 4,
-      "border_wait_m": 30,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
@@ -168,12 +169,12 @@
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 28,
-      "btc_funding_apr": -3.0,
-      "btc_oi_mil": 2163.2,
-      "btc_24h_change_pct": -1.55,
-      "dvol_index": 54.8,
-      "funding_stress": 24,
+      "score": 29,
+      "btc_funding_apr": -5.7,
+      "btc_oi_mil": 2164.8,
+      "btc_24h_change_pct": -1.61,
+      "dvol_index": 54.7,
+      "funding_stress": 27,
       "dvol_stress": 33,
       "price_shock_stress": 0,
       "fallback": false,
@@ -205,11 +206,11 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 6,
+      "score": 1,
       "wiki_z": 0.08,
       "wiki_articles_ok": 4,
-      "border_wait_m": 30,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
