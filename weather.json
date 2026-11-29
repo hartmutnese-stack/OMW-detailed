@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-11-29 14:30 UTC",
-  "generated_at": "2026-11-29T14:30:52Z",
-  "valid_until": "2026-11-29T17:00:52Z",
+  "timestamp": "2026-11-29 14:45 UTC",
+  "generated_at": "2026-11-29T14:45:35Z",
+  "valid_until": "2026-11-29T17:15:35Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.95,
+  "run_duration_seconds": 3.17,
   "symbol": "⛅",
   "composite_score": 30,
   "composite_raw": 30.75,
@@ -59,8 +59,7 @@
       "detail": "4/6 articles usable"
     },
     "cbp": {
-      "status": "CLOSED",
-      "detail": "Laredo feed reachable; no delay value"
+      "status": "OK"
     }
   },
   "transition": {
@@ -116,9 +115,9 @@
     "crypto_leverage": {
       "score": 26,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2298.4,
-      "btc_24h_change_pct": 0.62,
-      "dvol_index": 54.0,
+      "btc_oi_mil": 2406.6,
+      "btc_24h_change_pct": 1.25,
+      "dvol_index": 53.9,
       "funding_stress": 8,
       "dvol_stress": 31,
       "price_shock_stress": 0,
@@ -154,8 +153,8 @@
       "score": 1,
       "wiki_z": 0.08,
       "wiki_articles_ok": 4,
-      "border_wait_m": null,
-      "border_state": "CLOSED",
+      "border_wait_m": 5,
+      "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
@@ -171,9 +170,9 @@
     "crypto_247": {
       "score": 26,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2298.4,
-      "btc_24h_change_pct": 0.62,
-      "dvol_index": 54.0,
+      "btc_oi_mil": 2406.6,
+      "btc_24h_change_pct": 1.25,
+      "dvol_index": 53.9,
       "funding_stress": 8,
       "dvol_stress": 31,
       "price_shock_stress": 0,
@@ -209,8 +208,8 @@
       "score": 1,
       "wiki_z": 0.08,
       "wiki_articles_ok": 4,
-      "border_wait_m": null,
-      "border_state": "CLOSED",
+      "border_wait_m": 5,
+      "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
