@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-03 22:15 UTC",
-  "generated_at": "2026-12-03T22:15:38Z",
-  "valid_until": "2026-12-04T00:45:38Z",
+  "timestamp": "2026-12-03 22:30 UTC",
+  "generated_at": "2026-12-03T22:30:45Z",
+  "valid_until": "2026-12-04T01:00:45Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.3,
+  "run_duration_seconds": 2.69,
   "symbol": "🌧️",
-  "composite_score": 68,
-  "composite_raw": 68.25,
-  "composite_weighted": 46.25,
-  "storm_floor": 68.25,
+  "composite_score": 58,
+  "composite_raw": 58.5,
+  "composite_weighted": 31.35,
+  "storm_floor": 58.5,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
-  "display_score": 68,
+  "display_score": 58,
   "status": "SQUALL / DOWNPOUR",
   "desc": "Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing.",
   "color": "#ff6600",
@@ -78,7 +78,7 @@
     "grid_bots": {
       "status": "PAUSED",
       "color": "#ff0033",
-      "action": "Dislocation risk elevated (overall 68.2, vol 28, crypto 91). Reference: pause new grid bids.",
+      "action": "Dislocation risk elevated (overall 58.5, vol 28, crypto 78). Reference: pause new grid bids.",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -93,9 +93,9 @@
       "action": "Neutral baseline funding (+11.0% APR)."
     },
     "dark_pool": {
-      "status": "HIGH",
-      "color": "#ff0033",
-      "action": "High short volume share on SPY (62.8%)."
+      "status": "NOMINAL",
+      "color": "#00ff66",
+      "action": "Normal short volume share on SPY (43.9%)."
     },
     "collateral": {
       "status": "WATCH",
@@ -113,22 +113,22 @@
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 91,
+      "score": 78,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2471.7,
-      "btc_24h_change_pct": -9.31,
-      "dvol_index": 71.7,
+      "btc_oi_mil": 2564.7,
+      "btc_24h_change_pct": -8.29,
+      "dvol_index": 70.4,
       "funding_stress": 8,
-      "dvol_stress": 78,
-      "price_shock_stress": 91,
+      "dvol_stress": 74,
+      "price_shock_stress": 78,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "short_volume": {
-      "score": 82,
-      "spy_short_volume_ratio": 62.8,
-      "report_date": "20261202",
+      "score": 0,
+      "spy_short_volume_ratio": 43.9,
+      "report_date": "20261203",
       "fallback": false
     },
     "dollar_liquidity": {
@@ -168,22 +168,22 @@
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 91,
+      "score": 78,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2471.7,
-      "btc_24h_change_pct": -9.31,
-      "dvol_index": 71.7,
+      "btc_oi_mil": 2564.7,
+      "btc_24h_change_pct": -8.29,
+      "dvol_index": 70.4,
       "funding_stress": 8,
-      "dvol_stress": 78,
-      "price_shock_stress": 91,
+      "dvol_stress": 74,
+      "price_shock_stress": 78,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "dark_pool_finra": {
-      "score": 82,
-      "spy_short_volume_ratio": 62.8,
-      "report_date": "20261202",
+      "score": 0,
+      "spy_short_volume_ratio": 43.9,
+      "report_date": "20261203",
       "fallback": false
     },
     "liquidity_plumbing": {
