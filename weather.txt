@@ -1,27 +1,27 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.7.3
- 2026-12-03 17:15 UTC // COMPLETE // VALID UNTIL 2026-12-03T19:45:38Z
+ 2026-12-03 17:30 UTC // COMPLETE // VALID UNTIL 2026-12-03T20:00:52Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
  NOTICE: Purely heuristic. Not an investment signal, solicitation, or advice.
 
- OVERALL STATUS : SQUALL / DOWNPOUR [Score: 69/100]
- STORM FLOOR    : active, set by crypto_leverage (weighted 45.05, floor 69.0)
+ OVERALL STATUS : SEVERE GALE / SYSTEMIC SHOCK [Score: 75/100]
+ STORM FLOOR    : active, set by crypto_leverage (weighted 46.65, floor 75.0)
  DATA QUALITY   : HIGH [100/100]
- CURRENT REGIME : Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing.
+ CURRENT REGIME : High alert: widespread dislocation across multiple operational feeds.
 
  --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---
- [*] GRID BOTS    : PAUSED -> Dislocation risk elevated (overall 69.0, vol 27, crypto 92). Reference: pause new grid bids.
+ [*] GRID BOTS    : PAUSED -> Dislocation risk elevated (overall 75.0, vol 27, crypto 100). Reference: pause new grid bids.
  [*] DIP BUYING   : DEFENSIVE -> Support looks fragile; falling-knife risk is elevated.
  [*] CRYPTO PERPS : NOMINAL -> Neutral baseline funding (+11.0% APR).
  [*] SHORT VOLUME : HIGH -> High short volume share on SPY (62.8%).
  [*] COLLATERAL   : WATCH -> Swap operations quiet, but overall market friction is elevated.
 
  --- 6 PILLARS ---
- [1] Market Volatility : Score 27/100 (VIX: 18.58 | MOVE: 91.47)
- [2] Crypto Leverage   : Score 92/100 (Funding: +11.0% APR | DVOL: 65.1% | BTC 24h: -9.4%)
+ [1] Market Volatility : Score 27/100 (VIX: 18.38 | MOVE: 91.99)
+ [2] Crypto Leverage   : Score 100/100 (Funding: +11.0% APR | DVOL: 65.7% | BTC 24h: -10.1%)
  [3] Short Volume      : Score 82/100 (Short ratio: 62.8% (20261202))
  [4] Dollar Liquidity  : Score 16/100 (TGA: $942.1B | Swaps: $0.0B)
  [5] Credit Stress     : Score 27/100 (Filings: 13)
