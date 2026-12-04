@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-04 06:01 UTC",
-  "generated_at": "2026-12-04T06:01:00Z",
-  "valid_until": "2026-12-04T08:31:00Z",
+  "timestamp": "2026-12-04 06:15 UTC",
+  "generated_at": "2026-12-04T06:15:33Z",
+  "valid_until": "2026-12-04T08:45:33Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.2,
+  "run_duration_seconds": 2.41,
   "symbol": "🌧️",
-  "composite_score": 67,
-  "composite_raw": 67.5,
-  "composite_weighted": 32.35,
-  "storm_floor": 67.5,
+  "composite_score": 61,
+  "composite_raw": 61.5,
+  "composite_weighted": 30.75,
+  "storm_floor": 61.5,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
-  "display_score": 67,
+  "display_score": 61,
   "status": "SQUALL / DOWNPOUR",
   "desc": "Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing.",
   "color": "#ff6600",
@@ -59,7 +59,8 @@
       "detail": "4/6 articles usable"
     },
     "cbp": {
-      "status": "OK"
+      "status": "CLOSED",
+      "detail": "Laredo feed reachable; no delay value"
     }
   },
   "transition": {
@@ -78,7 +79,7 @@
     "grid_bots": {
       "status": "PAUSED",
       "color": "#ff0033",
-      "action": "Dislocation risk elevated (overall 67.5, vol 28, crypto 90). Reference: pause new grid bids.",
+      "action": "Dislocation risk elevated (overall 61.5, vol 28, crypto 82). Reference: pause new grid bids.",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -90,7 +91,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+5.0% APR)."
+      "action": "Neutral baseline funding (+10.3% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -113,14 +114,14 @@
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 90,
-      "btc_funding_apr": 5.0,
-      "btc_oi_mil": 2253.8,
-      "btc_24h_change_pct": -9.26,
-      "dvol_index": 79.1,
-      "funding_stress": 15,
+      "score": 82,
+      "btc_funding_apr": 10.3,
+      "btc_oi_mil": 2258.9,
+      "btc_24h_change_pct": -7.79,
+      "dvol_index": 79.0,
+      "funding_stress": 8,
       "dvol_stress": 97,
-      "price_shock_stress": 90,
+      "price_shock_stress": 72,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -153,8 +154,8 @@
       "score": 5,
       "wiki_z": 0.37,
       "wiki_articles_ok": 4,
-      "border_wait_m": 0,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
@@ -168,14 +169,14 @@
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 90,
-      "btc_funding_apr": 5.0,
-      "btc_oi_mil": 2253.8,
-      "btc_24h_change_pct": -9.26,
-      "dvol_index": 79.1,
-      "funding_stress": 15,
+      "score": 82,
+      "btc_funding_apr": 10.3,
+      "btc_oi_mil": 2258.9,
+      "btc_24h_change_pct": -7.79,
+      "dvol_index": 79.0,
+      "funding_stress": 8,
       "dvol_stress": 97,
-      "price_shock_stress": 90,
+      "price_shock_stress": 72,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -208,8 +209,8 @@
       "score": 5,
       "wiki_z": 0.37,
       "wiki_articles_ok": 4,
-      "border_wait_m": 0,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
