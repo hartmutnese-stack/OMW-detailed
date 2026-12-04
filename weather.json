@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-04 21:30 UTC",
-  "generated_at": "2026-12-04T21:30:50Z",
-  "valid_until": "2026-12-05T00:00:50Z",
+  "timestamp": "2026-12-04 21:40 UTC",
+  "generated_at": "2026-12-04T21:40:15Z",
+  "valid_until": "2026-12-05T00:10:15Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.43,
+  "run_duration_seconds": 2.23,
   "symbol": "⛈️",
   "composite_score": 75,
   "composite_raw": 75.0,
-  "composite_weighted": 47.25,
+  "composite_weighted": 48.0,
   "storm_floor": 75.0,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -115,9 +115,9 @@
     "crypto_leverage": {
       "score": 100,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2382.8,
-      "btc_24h_change_pct": -11.09,
-      "dvol_index": 89.2,
+      "btc_oi_mil": 2416.1,
+      "btc_24h_change_pct": -10.6,
+      "dvol_index": 89.0,
       "funding_stress": 8,
       "dvol_stress": 100,
       "price_shock_stress": 100,
@@ -143,9 +143,9 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 31,
-      "sec_8k_filings": 14,
-      "sec_8k_item_204": 5,
+      "score": 36,
+      "sec_8k_filings": 15,
+      "sec_8k_item_204": 6,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
@@ -170,9 +170,9 @@
     "crypto_247": {
       "score": 100,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2382.8,
-      "btc_24h_change_pct": -11.09,
-      "dvol_index": 89.2,
+      "btc_oi_mil": 2416.1,
+      "btc_24h_change_pct": -10.6,
+      "dvol_index": 89.0,
       "funding_stress": 8,
       "dvol_stress": 100,
       "price_shock_stress": 100,
@@ -198,9 +198,9 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 31,
-      "sec_8k_filings": 14,
-      "sec_8k_item_204": 5,
+      "score": 36,
+      "sec_8k_filings": 15,
+      "sec_8k_item_204": 6,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
