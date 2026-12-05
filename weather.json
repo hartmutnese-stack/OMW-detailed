@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-05 06:00 UTC",
-  "generated_at": "2026-12-05T06:00:57Z",
-  "valid_until": "2026-12-05T08:30:57Z",
+  "timestamp": "2026-12-05 06:15 UTC",
+  "generated_at": "2026-12-05T06:15:35Z",
+  "valid_until": "2026-12-05T08:45:35Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.38,
+  "run_duration_seconds": 3.78,
   "symbol": "⛈️",
   "composite_score": 75,
   "composite_raw": 75.0,
@@ -59,7 +59,8 @@
       "detail": "4/6 articles usable"
     },
     "cbp": {
-      "status": "OK"
+      "status": "CLOSED",
+      "detail": "Laredo feed reachable; no delay value"
     }
   },
   "transition": {
@@ -115,9 +116,9 @@
     "crypto_leverage": {
       "score": 100,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2188.0,
-      "btc_24h_change_pct": -14.06,
-      "dvol_index": 104.6,
+      "btc_oi_mil": 2219.0,
+      "btc_24h_change_pct": -14.03,
+      "dvol_index": 104.9,
       "funding_stress": 8,
       "dvol_stress": 100,
       "price_shock_stress": 100,
@@ -153,8 +154,8 @@
       "score": 5,
       "wiki_z": 0.36,
       "wiki_articles_ok": 4,
-      "border_wait_m": 5,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
@@ -170,9 +171,9 @@
     "crypto_247": {
       "score": 100,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2188.0,
-      "btc_24h_change_pct": -14.06,
-      "dvol_index": 104.6,
+      "btc_oi_mil": 2219.0,
+      "btc_24h_change_pct": -14.03,
+      "dvol_index": 104.9,
       "funding_stress": 8,
       "dvol_stress": 100,
       "price_shock_stress": 100,
@@ -208,8 +209,8 @@
       "score": 5,
       "wiki_z": 0.36,
       "wiki_articles_ok": 4,
-      "border_wait_m": 5,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
