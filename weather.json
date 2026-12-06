@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-06 13:15 UTC",
-  "generated_at": "2026-12-06T13:15:37Z",
-  "valid_until": "2026-12-06T15:45:37Z",
-  "run_status": "COMPLETE",
+  "timestamp": "2026-12-06 13:30 UTC",
+  "generated_at": "2026-12-06T13:30:45Z",
+  "valid_until": "2026-12-06T16:00:45Z",
+  "run_status": "DEGRADED",
   "run_duration_seconds": 2.76,
   "symbol": "🌧️",
   "composite_score": 63,
   "composite_raw": 63.75,
-  "composite_weighted": 54.8,
+  "composite_weighted": 52.85,
   "storm_floor": 63.75,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -19,17 +19,19 @@
   "color": "#ff6600",
   "data_quality": {
     "status": "HIGH",
-    "score": 100,
-    "fallback_count": 0,
+    "score": 90,
+    "fallback_count": 1,
     "stale_count": 0,
-    "degraded_feeds": []
+    "degraded_feeds": [
+      "sec"
+    ]
   },
   "fallback_flags": {
     "market_volatility": false,
     "crypto_leverage": false,
     "short_volume": false,
     "dollar_liquidity": false,
-    "credit_stress": false,
+    "credit_stress": true,
     "odds_and_ends": false
   },
   "feed_health": {
@@ -52,7 +54,8 @@
       "status": "OK"
     },
     "sec": {
-      "status": "OK"
+      "status": "FALLBACK",
+      "error_type": "INVALID_RESPONSE"
     },
     "wikipedia": {
       "status": "OK",
@@ -73,7 +76,7 @@
     "recovery_target": null,
     "status_changed": false,
     "market_status": "PAUSED",
-    "clean_runs": 2
+    "clean_runs": 0
   },
   "tactical_posture": {
     "grid_bots": {
@@ -116,8 +119,8 @@
     "crypto_leverage": {
       "score": 85,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2403.2,
-      "btc_24h_change_pct": 11.94,
+      "btc_oi_mil": 2406.9,
+      "btc_24h_change_pct": 11.11,
       "dvol_index": 83.3,
       "funding_stress": 8,
       "dvol_stress": 100,
@@ -144,11 +147,11 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 31,
-      "sec_8k_filings": 14,
-      "sec_8k_item_204": 6,
-      "sec_8k_item_204_complete": true,
-      "fallback": false
+      "score": 18,
+      "sec_8k_filings": 11,
+      "sec_8k_item_204": null,
+      "sec_8k_item_204_complete": false,
+      "fallback": true
     },
     "odds_and_ends": {
       "score": 4,
@@ -171,8 +174,8 @@
     "crypto_247": {
       "score": 85,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2403.2,
-      "btc_24h_change_pct": 11.94,
+      "btc_oi_mil": 2406.9,
+      "btc_24h_change_pct": 11.11,
       "dvol_index": 83.3,
       "funding_stress": 8,
       "dvol_stress": 100,
@@ -199,11 +202,11 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 31,
-      "sec_8k_filings": 14,
-      "sec_8k_item_204": 6,
-      "sec_8k_item_204_complete": true,
-      "fallback": false
+      "score": 18,
+      "sec_8k_filings": 11,
+      "sec_8k_item_204": null,
+      "sec_8k_item_204_complete": false,
+      "fallback": true
     },
     "cognitive_physical": {
       "score": 4,
