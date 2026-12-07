@@ -1,27 +1,27 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.7.3
- 2026-12-07 08:01 UTC // COMPLETE // VALID UNTIL 2026-12-07T10:31:01Z
+ 2026-12-07 08:15 UTC // COMPLETE // VALID UNTIL 2026-12-07T10:45:37Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
  NOTICE: Purely heuristic. Not an investment signal, solicitation, or advice.
 
- OVERALL STATUS : SQUALL / DOWNPOUR [Score: 57/100]
- STORM FLOOR    : active, set by crypto_leverage (weighted 53.1, floor 57.75)
+ OVERALL STATUS : SQUALL / DOWNPOUR [Score: 59/100]
+ STORM FLOOR    : active, set by crypto_leverage (weighted 53.5, floor 59.25)
  DATA QUALITY   : HIGH [100/100]
  CURRENT REGIME : Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing.
 
  --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---
- [*] GRID BOTS    : PAUSED -> Dislocation risk elevated (overall 57.8, vol 33, crypto 77). Reference: pause new grid bids.
+ [*] GRID BOTS    : PAUSED -> Dislocation risk elevated (overall 59.2, vol 33, crypto 79). Reference: pause new grid bids.
  [*] DIP BUYING   : DEFENSIVE -> Support looks fragile; falling-knife risk is elevated.
- [*] CRYPTO PERPS : NOMINAL -> Moderate derivatives bias (-7.0% APR).
+ [*] CRYPTO PERPS : NOMINAL -> Moderate derivatives bias (-2.9% APR).
  [*] SHORT VOLUME : HIGH -> High short volume share on SPY (62.7%).
  [*] COLLATERAL   : WATCH -> Swap operations quiet, but overall market friction is elevated.
 
  --- 6 PILLARS ---
  [1] Market Volatility : Score 33/100 (VIX: 21.67 | MOVE: 90.43)
- [2] Crypto Leverage   : Score 77/100 (Funding: -7.0% APR | DVOL: 76.6% | BTC 24h: +8.9%)
+ [2] Crypto Leverage   : Score 79/100 (Funding: -2.9% APR | DVOL: 77.5% | BTC 24h: +9.5%)
  [3] Short Volume      : Score 81/100 (Short ratio: 62.7% (20261204))
  [4] Dollar Liquidity  : Score 70/100 (TGA: $888.1B | Swaps: $0.0B)
  [5] Credit Stress     : Score 31/100 (Filings: 14)
