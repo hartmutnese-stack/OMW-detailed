@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-08 20:15 UTC",
-  "generated_at": "2026-12-08T20:15:38Z",
-  "valid_until": "2026-12-08T22:45:38Z",
+  "timestamp": "2026-12-08 20:30 UTC",
+  "generated_at": "2026-12-08T20:30:46Z",
+  "valid_until": "2026-12-08T23:00:46Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 5.37,
+  "run_duration_seconds": 3.6,
   "symbol": "🌧️",
   "composite_score": 55,
   "composite_raw": 55.5,
@@ -90,7 +90,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+4.5% APR)."
+      "action": "Moderate derivatives bias (+3.2% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -106,19 +106,19 @@
   "pillars": {
     "market_volatility": {
       "score": 35,
-      "vix": 21.65,
-      "move_index": 93.55,
+      "vix": 21.43,
+      "move_index": 93.6,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_leverage": {
       "score": 74,
-      "btc_funding_apr": 4.5,
-      "btc_oi_mil": 2224.3,
-      "btc_24h_change_pct": 0.27,
+      "btc_funding_apr": 3.2,
+      "btc_oi_mil": 2221.7,
+      "btc_24h_change_pct": 0.1,
       "dvol_index": 75.6,
-      "funding_stress": 15,
+      "funding_stress": 17,
       "dvol_stress": 88,
       "price_shock_stress": 0,
       "fallback": false,
@@ -161,19 +161,19 @@
     },
     "market_implied": {
       "score": 35,
-      "vix": 21.65,
-      "move_index": 93.55,
+      "vix": 21.43,
+      "move_index": 93.6,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_247": {
       "score": 74,
-      "btc_funding_apr": 4.5,
-      "btc_oi_mil": 2224.3,
-      "btc_24h_change_pct": 0.27,
+      "btc_funding_apr": 3.2,
+      "btc_oi_mil": 2221.7,
+      "btc_24h_change_pct": 0.1,
       "dvol_index": 75.6,
-      "funding_stress": 15,
+      "funding_stress": 17,
       "dvol_stress": 88,
       "price_shock_stress": 0,
       "fallback": false,
