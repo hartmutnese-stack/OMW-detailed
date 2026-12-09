@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-09 14:15 UTC",
-  "generated_at": "2026-12-09T14:15:39Z",
-  "valid_until": "2026-12-09T16:45:39Z",
+  "timestamp": "2026-12-09 14:30 UTC",
+  "generated_at": "2026-12-09T14:30:48Z",
+  "valid_until": "2026-12-09T17:00:48Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.3,
+  "run_duration_seconds": 3.15,
   "symbol": "🌧️",
   "composite_score": 54,
   "composite_raw": 54.75,
@@ -91,7 +91,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+2.9% APR)."
+      "action": "Moderate derivatives bias (+5.4% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -107,19 +107,19 @@
   "pillars": {
     "market_volatility": {
       "score": 34,
-      "vix": 21.97,
-      "move_index": 91.51,
+      "vix": 21.82,
+      "move_index": 91.53,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_leverage": {
       "score": 73,
-      "btc_funding_apr": 2.9,
-      "btc_oi_mil": 2233.6,
-      "btc_24h_change_pct": 4.17,
+      "btc_funding_apr": 5.4,
+      "btc_oi_mil": 2240.3,
+      "btc_24h_change_pct": 4.73,
       "dvol_index": 75.0,
-      "funding_stress": 17,
+      "funding_stress": 14,
       "dvol_stress": 86,
       "price_shock_stress": 0,
       "fallback": false,
@@ -162,19 +162,19 @@
     },
     "market_implied": {
       "score": 34,
-      "vix": 21.97,
-      "move_index": 91.51,
+      "vix": 21.82,
+      "move_index": 91.53,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_247": {
       "score": 73,
-      "btc_funding_apr": 2.9,
-      "btc_oi_mil": 2233.6,
-      "btc_24h_change_pct": 4.17,
+      "btc_funding_apr": 5.4,
+      "btc_oi_mil": 2240.3,
+      "btc_24h_change_pct": 4.73,
       "dvol_index": 75.0,
-      "funding_stress": 17,
+      "funding_stress": 14,
       "dvol_stress": 86,
       "price_shock_stress": 0,
       "fallback": false,
