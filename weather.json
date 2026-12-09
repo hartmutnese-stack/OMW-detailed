@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-09 22:15 UTC",
-  "generated_at": "2026-12-09T22:15:40Z",
-  "valid_until": "2026-12-10T00:45:40Z",
+  "timestamp": "2026-12-09 22:30 UTC",
+  "generated_at": "2026-12-09T22:30:43Z",
+  "valid_until": "2026-12-10T01:00:43Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 2.76,
+  "run_duration_seconds": 3.16,
   "symbol": "⛅",
   "composite_score": 46,
   "composite_raw": 46.5,
@@ -91,12 +91,12 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Neutral baseline funding (+11.0% APR)."
+      "action": "Neutral baseline funding (+10.4% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Normal short volume share on SPY (35.9%)."
+      "action": "Normal short volume share on SPY (31.4%)."
     },
     "collateral": {
       "status": "STABLE",
@@ -115,10 +115,10 @@
     },
     "crypto_leverage": {
       "score": 62,
-      "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2181.3,
-      "btc_24h_change_pct": 5.64,
-      "dvol_index": 70.0,
+      "btc_funding_apr": 10.4,
+      "btc_oi_mil": 2176.5,
+      "btc_24h_change_pct": 5.65,
+      "dvol_index": 69.9,
       "funding_stress": 8,
       "dvol_stress": 73,
       "price_shock_stress": 0,
@@ -128,8 +128,8 @@
     },
     "short_volume": {
       "score": 0,
-      "spy_short_volume_ratio": 35.9,
-      "report_date": "20261208",
+      "spy_short_volume_ratio": 31.4,
+      "report_date": "20261209",
       "fallback": false
     },
     "dollar_liquidity": {
@@ -170,10 +170,10 @@
     },
     "crypto_247": {
       "score": 62,
-      "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2181.3,
-      "btc_24h_change_pct": 5.64,
-      "dvol_index": 70.0,
+      "btc_funding_apr": 10.4,
+      "btc_oi_mil": 2176.5,
+      "btc_24h_change_pct": 5.65,
+      "dvol_index": 69.9,
       "funding_stress": 8,
       "dvol_stress": 73,
       "price_shock_stress": 0,
@@ -183,8 +183,8 @@
     },
     "dark_pool_finra": {
       "score": 0,
-      "spy_short_volume_ratio": 35.9,
-      "report_date": "20261208",
+      "spy_short_volume_ratio": 31.4,
+      "report_date": "20261209",
       "fallback": false
     },
     "liquidity_plumbing": {
