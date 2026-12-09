@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-08 23:45 UTC",
-  "generated_at": "2026-12-08T23:45:35Z",
-  "valid_until": "2026-12-09T02:15:35Z",
+  "timestamp": "2026-12-09 00:01 UTC",
+  "generated_at": "2026-12-09T00:01:08Z",
+  "valid_until": "2026-12-09T02:31:08Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 2.8,
+  "run_duration_seconds": 3.95,
   "symbol": "🌧️",
   "composite_score": 55,
   "composite_raw": 55.5,
-  "composite_weighted": 40.9,
+  "composite_weighted": 37.5,
   "storm_floor": 55.5,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -90,7 +90,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Neutral baseline funding (+11.0% APR)."
+      "action": "Moderate derivatives bias (+5.9% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -114,11 +114,11 @@
     },
     "crypto_leverage": {
       "score": 74,
-      "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2194.6,
-      "btc_24h_change_pct": -0.13,
-      "dvol_index": 75.5,
-      "funding_stress": 8,
+      "btc_funding_apr": 5.9,
+      "btc_oi_mil": 2203.1,
+      "btc_24h_change_pct": -0.17,
+      "dvol_index": 75.8,
+      "funding_stress": 14,
       "dvol_stress": 88,
       "price_shock_stress": 0,
       "fallback": false,
@@ -143,15 +143,15 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 36,
-      "sec_8k_filings": 15,
-      "sec_8k_item_204": 7,
+      "score": 14,
+      "sec_8k_filings": 10,
+      "sec_8k_item_204": 6,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 21,
-      "wiki_z": 0.29,
+      "score": 20,
+      "wiki_z": 0.24,
       "wiki_articles_ok": 4,
       "border_wait_m": 60,
       "border_state": "OBSERVED",
@@ -169,11 +169,11 @@
     },
     "crypto_247": {
       "score": 74,
-      "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2194.6,
-      "btc_24h_change_pct": -0.13,
-      "dvol_index": 75.5,
-      "funding_stress": 8,
+      "btc_funding_apr": 5.9,
+      "btc_oi_mil": 2203.1,
+      "btc_24h_change_pct": -0.17,
+      "dvol_index": 75.8,
+      "funding_stress": 14,
       "dvol_stress": 88,
       "price_shock_stress": 0,
       "fallback": false,
@@ -198,15 +198,15 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 36,
-      "sec_8k_filings": 15,
-      "sec_8k_item_204": 7,
+      "score": 14,
+      "sec_8k_filings": 10,
+      "sec_8k_item_204": 6,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 21,
-      "wiki_z": 0.29,
+      "score": 20,
+      "wiki_z": 0.24,
       "wiki_articles_ok": 4,
       "border_wait_m": 60,
       "border_state": "OBSERVED",
