@@ -1,30 +1,30 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.7.3
- 2026-12-10 11:15 UTC // COMPLETE // VALID UNTIL 2026-12-10T13:45:43Z
+ 2026-12-10 11:30 UTC // COMPLETE // VALID UNTIL 2026-12-10T14:00:53Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
  NOTICE: Purely heuristic. Not an investment signal, solicitation, or advice.
 
- OVERALL STATUS : SCATTERED CLOUDS [Score: 47/100]
- STORM FLOOR    : active, set by crypto_leverage (weighted 34.45, floor 47.25)
+ OVERALL STATUS : SCATTERED CLOUDS [Score: 46/100]
+ STORM FLOOR    : active, set by crypto_leverage (weighted 35.0, floor 46.5)
  DATA QUALITY   : HIGH [100/100]
  CURRENT REGIME : Operational noise within standard ranges. No immediate systemic fracture.
 
  --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---
  [*] GRID BOTS    : PAUSED -> Staying paused until overall, volatility, and crypto scores fall below 58.
  [*] DIP BUYING   : DEFENSIVE -> Support looks fragile; falling-knife risk is elevated.
- [*] CRYPTO PERPS : HEAVY SHORT -> Negative perp funding (-10.3% APR). Potential short squeeze.
+ [*] CRYPTO PERPS : NOMINAL -> Moderate derivatives bias (-6.4% APR).
  [*] SHORT VOLUME : NOMINAL -> Normal short volume share on SPY (31.4%).
  [*] COLLATERAL   : STABLE -> No meaningful central bank swap operations.
 
  --- 6 PILLARS ---
- [1] Market Volatility : Score 31/100 (VIX: 21.4 | MOVE: 88.74)
- [2] Crypto Leverage   : Score 63/100 (Funding: -10.3% APR | DVOL: 70.5% | BTC 24h: -0.7%)
+ [1] Market Volatility : Score 31/100 (VIX: 21.17 | MOVE: 88.74)
+ [2] Crypto Leverage   : Score 62/100 (Funding: -6.4% APR | DVOL: 70.4% | BTC 24h: -0.9%)
  [3] Short Volume      : Score 0/100 (Short ratio: 31.4% (20261209))
  [4] Dollar Liquidity  : Score 70/100 (TGA: $860.6B | Swaps: $0.0B)
- [5] Credit Stress     : Score 9/100 (Filings: 9)
+ [5] Credit Stress     : Score 14/100 (Filings: 10)
  [6] Odds and Ends     : Score 3/100 (Wiki Z: +0.23σ | Border: closed / no data)
 
  API: curl -sL https://omw.hartmut-nese.workers.dev/weather.json
