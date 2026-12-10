@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-10 06:00 UTC",
-  "generated_at": "2026-12-10T06:00:56Z",
-  "valid_until": "2026-12-10T08:30:56Z",
+  "timestamp": "2026-12-10 06:15 UTC",
+  "generated_at": "2026-12-10T06:15:38Z",
+  "valid_until": "2026-12-10T08:45:38Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.7,
+  "run_duration_seconds": 2.23,
   "symbol": "🌧️",
   "composite_score": 50,
   "composite_raw": 50.25,
-  "composite_weighted": 36.65,
+  "composite_weighted": 35.05,
   "storm_floor": 50.25,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -59,7 +59,8 @@
       "detail": "4/6 articles usable"
     },
     "cbp": {
-      "status": "OK"
+      "status": "CLOSED",
+      "detail": "Laredo feed reachable; no delay value"
     }
   },
   "transition": {
@@ -115,8 +116,8 @@
     "crypto_leverage": {
       "score": 67,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2190.0,
-      "btc_24h_change_pct": 2.5,
+      "btc_oi_mil": 2185.4,
+      "btc_24h_change_pct": 2.41,
       "dvol_index": 72.1,
       "funding_stress": 8,
       "dvol_stress": 79,
@@ -150,11 +151,11 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 19,
+      "score": 3,
       "wiki_z": 0.23,
       "wiki_articles_ok": 4,
-      "border_wait_m": 60,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
@@ -170,8 +171,8 @@
     "crypto_247": {
       "score": 67,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2190.0,
-      "btc_24h_change_pct": 2.5,
+      "btc_oi_mil": 2185.4,
+      "btc_24h_change_pct": 2.41,
       "dvol_index": 72.1,
       "funding_stress": 8,
       "dvol_stress": 79,
@@ -205,11 +206,11 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 19,
+      "score": 3,
       "wiki_z": 0.23,
       "wiki_articles_ok": 4,
-      "border_wait_m": 60,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
