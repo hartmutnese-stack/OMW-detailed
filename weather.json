@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-10 17:30 UTC",
-  "generated_at": "2026-12-10T17:30:50Z",
-  "valid_until": "2026-12-10T20:00:50Z",
+  "timestamp": "2026-12-10 17:45 UTC",
+  "generated_at": "2026-12-10T17:45:39Z",
+  "valid_until": "2026-12-10T20:15:39Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.22,
+  "run_duration_seconds": 2.91,
   "symbol": "⛅",
   "composite_score": 47,
   "composite_raw": 47.25,
-  "composite_weighted": 36.9,
+  "composite_weighted": 37.1,
   "storm_floor": 47.25,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -105,9 +105,9 @@
   },
   "pillars": {
     "market_volatility": {
-      "score": 35,
-      "vix": 24.27,
-      "move_index": 84.44,
+      "score": 36,
+      "vix": 24.64,
+      "move_index": 84.49,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -115,12 +115,12 @@
     "crypto_leverage": {
       "score": 63,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2032.9,
-      "btc_24h_change_pct": -5.96,
-      "dvol_index": 70.7,
+      "btc_oi_mil": 2033.1,
+      "btc_24h_change_pct": -6.09,
+      "dvol_index": 70.6,
       "funding_stress": 8,
       "dvol_stress": 75,
-      "price_shock_stress": 49,
+      "price_shock_stress": 51,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -160,9 +160,9 @@
       "cbp_fallback": false
     },
     "market_implied": {
-      "score": 35,
-      "vix": 24.27,
-      "move_index": 84.44,
+      "score": 36,
+      "vix": 24.64,
+      "move_index": 84.49,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -170,12 +170,12 @@
     "crypto_247": {
       "score": 63,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2032.9,
-      "btc_24h_change_pct": -5.96,
-      "dvol_index": 70.7,
+      "btc_oi_mil": 2033.1,
+      "btc_24h_change_pct": -6.09,
+      "dvol_index": 70.6,
       "funding_stress": 8,
       "dvol_stress": 75,
-      "price_shock_stress": 49,
+      "price_shock_stress": 51,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
