@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-10 23:15 UTC",
-  "generated_at": "2026-12-10T23:15:38Z",
-  "valid_until": "2026-12-11T01:45:38Z",
+  "timestamp": "2026-12-10 23:30 UTC",
+  "generated_at": "2026-12-10T23:30:48Z",
+  "valid_until": "2026-12-11T02:00:48Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.05,
+  "run_duration_seconds": 3.64,
   "symbol": "🌧️",
   "composite_score": 51,
   "composite_raw": 51.0,
-  "composite_weighted": 41.9,
+  "composite_weighted": 42.65,
   "storm_floor": 51.0,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -90,7 +90,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+7.0% APR)."
+      "action": "Neutral baseline funding (+9.4% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -114,13 +114,13 @@
     },
     "crypto_leverage": {
       "score": 68,
-      "btc_funding_apr": 7.0,
-      "btc_oi_mil": 2005.4,
-      "btc_24h_change_pct": -6.04,
-      "dvol_index": 72.8,
-      "funding_stress": 12,
+      "btc_funding_apr": 9.4,
+      "btc_oi_mil": 2003.2,
+      "btc_24h_change_pct": -6.29,
+      "dvol_index": 72.9,
+      "funding_stress": 9,
       "dvol_stress": 81,
-      "price_shock_stress": 50,
+      "price_shock_stress": 53,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -143,9 +143,9 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 9,
-      "sec_8k_filings": 9,
-      "sec_8k_item_204": 7,
+      "score": 14,
+      "sec_8k_filings": 10,
+      "sec_8k_item_204": 8,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
@@ -169,13 +169,13 @@
     },
     "crypto_247": {
       "score": 68,
-      "btc_funding_apr": 7.0,
-      "btc_oi_mil": 2005.4,
-      "btc_24h_change_pct": -6.04,
-      "dvol_index": 72.8,
-      "funding_stress": 12,
+      "btc_funding_apr": 9.4,
+      "btc_oi_mil": 2003.2,
+      "btc_24h_change_pct": -6.29,
+      "dvol_index": 72.9,
+      "funding_stress": 9,
       "dvol_stress": 81,
-      "price_shock_stress": 50,
+      "price_shock_stress": 53,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -198,9 +198,9 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 9,
-      "sec_8k_filings": 9,
-      "sec_8k_item_204": 7,
+      "score": 14,
+      "sec_8k_filings": 10,
+      "sec_8k_item_204": 8,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
