@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-10 21:30 UTC",
-  "generated_at": "2026-12-10T21:30:48Z",
-  "valid_until": "2026-12-11T00:00:48Z",
+  "timestamp": "2026-12-10 21:45 UTC",
+  "generated_at": "2026-12-10T21:45:37Z",
+  "valid_until": "2026-12-11T00:15:37Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.16,
+  "run_duration_seconds": 3.63,
   "symbol": "🌧️",
   "composite_score": 51,
   "composite_raw": 51.0,
@@ -107,7 +107,7 @@
     "market_volatility": {
       "score": 40,
       "vix": 26.23,
-      "move_index": 86.06,
+      "move_index": 86.09,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -115,9 +115,9 @@
     "crypto_leverage": {
       "score": 68,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2038.5,
-      "btc_24h_change_pct": -5.5,
-      "dvol_index": 72.7,
+      "btc_oi_mil": 2040.1,
+      "btc_24h_change_pct": -5.49,
+      "dvol_index": 72.5,
       "funding_stress": 8,
       "dvol_stress": 80,
       "price_shock_stress": 43,
@@ -162,7 +162,7 @@
     "market_implied": {
       "score": 40,
       "vix": 26.23,
-      "move_index": 86.06,
+      "move_index": 86.09,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -170,9 +170,9 @@
     "crypto_247": {
       "score": 68,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2038.5,
-      "btc_24h_change_pct": -5.5,
-      "dvol_index": 72.7,
+      "btc_oi_mil": 2040.1,
+      "btc_24h_change_pct": -5.49,
+      "dvol_index": 72.5,
       "funding_stress": 8,
       "dvol_stress": 80,
       "price_shock_stress": 43,
