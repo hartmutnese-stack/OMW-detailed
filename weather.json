@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-10 23:45 UTC",
-  "generated_at": "2026-12-10T23:45:37Z",
-  "valid_until": "2026-12-11T02:15:37Z",
+  "timestamp": "2026-12-11 00:01 UTC",
+  "generated_at": "2026-12-11T00:01:07Z",
+  "valid_until": "2026-12-11T02:31:07Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.54,
+  "run_duration_seconds": 5.64,
   "symbol": "🌧️",
   "composite_score": 51,
-  "composite_raw": 51.0,
-  "composite_weighted": 42.65,
-  "storm_floor": 51.0,
+  "composite_raw": 51.75,
+  "composite_weighted": 42.95,
+  "storm_floor": 51.75,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
   "display_score": 51,
@@ -78,7 +78,7 @@
     "grid_bots": {
       "status": "PAUSED",
       "color": "#ff0033",
-      "action": "Dislocation risk elevated (overall 51.0, vol 40, crypto 68). Reference: pause new grid bids.",
+      "action": "Dislocation risk elevated (overall 51.8, vol 40, crypto 69). Reference: pause new grid bids.",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -90,7 +90,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Neutral baseline funding (+9.0% APR)."
+      "action": "Neutral baseline funding (+11.0% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -113,14 +113,14 @@
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 68,
-      "btc_funding_apr": 9.0,
-      "btc_oi_mil": 1999.5,
-      "btc_24h_change_pct": -7.04,
-      "dvol_index": 73.1,
-      "funding_stress": 10,
-      "dvol_stress": 81,
-      "price_shock_stress": 63,
+      "score": 69,
+      "btc_funding_apr": 11.0,
+      "btc_oi_mil": 2003.8,
+      "btc_24h_change_pct": -6.9,
+      "dvol_index": 73.3,
+      "funding_stress": 8,
+      "dvol_stress": 82,
+      "price_shock_stress": 61,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -150,8 +150,8 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 19,
-      "wiki_z": 0.23,
+      "score": 20,
+      "wiki_z": 0.27,
       "wiki_articles_ok": 4,
       "border_wait_m": 60,
       "border_state": "OBSERVED",
@@ -168,14 +168,14 @@
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 68,
-      "btc_funding_apr": 9.0,
-      "btc_oi_mil": 1999.5,
-      "btc_24h_change_pct": -7.04,
-      "dvol_index": 73.1,
-      "funding_stress": 10,
-      "dvol_stress": 81,
-      "price_shock_stress": 63,
+      "score": 69,
+      "btc_funding_apr": 11.0,
+      "btc_oi_mil": 2003.8,
+      "btc_24h_change_pct": -6.9,
+      "dvol_index": 73.3,
+      "funding_stress": 8,
+      "dvol_stress": 82,
+      "price_shock_stress": 61,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -205,8 +205,8 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 19,
-      "wiki_z": 0.23,
+      "score": 20,
+      "wiki_z": 0.27,
       "wiki_articles_ok": 4,
       "border_wait_m": 60,
       "border_state": "OBSERVED",
