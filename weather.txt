@@ -1,27 +1,27 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.7.3
- 2026-12-11 08:15 UTC // COMPLETE // VALID UNTIL 2026-12-11T10:45:47Z
+ 2026-12-11 08:30 UTC // COMPLETE // VALID UNTIL 2026-12-11T11:00:50Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
  NOTICE: Purely heuristic. Not an investment signal, solicitation, or advice.
 
- OVERALL STATUS : SQUALL / DOWNPOUR [Score: 51/100]
- STORM FLOOR    : active, set by crypto_leverage (weighted 41.05, floor 51.75)
+ OVERALL STATUS : SCATTERED CLOUDS [Score: 48/100]
+ STORM FLOOR    : active, set by crypto_leverage (weighted 40.65, floor 48.0)
  DATA QUALITY   : HIGH [100/100]
- CURRENT REGIME : Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing.
+ CURRENT REGIME : Operational noise within standard ranges. No immediate systemic fracture.
 
  --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---
- [*] GRID BOTS    : PAUSED -> Dislocation risk elevated (overall 51.8, vol 40, crypto 69). Reference: pause new grid bids.
+ [*] GRID BOTS    : PAUSED -> Staying paused until overall, volatility, and crypto scores fall below 58.
  [*] DIP BUYING   : DEFENSIVE -> Support looks fragile; falling-knife risk is elevated.
- [*] CRYPTO PERPS : HEAVY SHORT -> Negative perp funding (-17.3% APR). Potential short squeeze.
+ [*] CRYPTO PERPS : HEAVY SHORT -> Negative perp funding (-13.8% APR). Potential short squeeze.
  [*] SHORT VOLUME : NOMINAL -> Normal short volume share on SPY (51.1%).
- [*] COLLATERAL   : WATCH -> Swap operations quiet, but overall market friction is elevated.
+ [*] COLLATERAL   : STABLE -> No meaningful central bank swap operations.
 
  --- 6 PILLARS ---
- [1] Market Volatility : Score 40/100 (VIX: 26.23 | MOVE: 86.09)
- [2] Crypto Leverage   : Score 69/100 (Funding: -17.3% APR | DVOL: 71.5% | BTC 24h: -3.7%)
+ [1] Market Volatility : Score 43/100 (VIX: 27.41 | MOVE: 86.09)
+ [2] Crypto Leverage   : Score 64/100 (Funding: -13.8% APR | DVOL: 71.0% | BTC 24h: -3.4%)
  [3] Short Volume      : Score 23/100 (Short ratio: 51.1% (20261210))
  [4] Dollar Liquidity  : Score 67/100 (TGA: $823.0B | Swaps: $0.0B)
  [5] Credit Stress     : Score 14/100 (Filings: 10)
