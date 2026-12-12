@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-12 18:30 UTC",
-  "generated_at": "2026-12-12T18:30:50Z",
-  "valid_until": "2026-12-12T21:00:50Z",
+  "timestamp": "2026-12-12 18:45 UTC",
+  "generated_at": "2026-12-12T18:45:36Z",
+  "valid_until": "2026-12-12T21:15:36Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.69,
+  "run_duration_seconds": 3.33,
   "symbol": "⛅",
   "composite_score": 43,
   "composite_raw": 43.5,
-  "composite_weighted": 35.05,
+  "composite_weighted": 36.15,
   "storm_floor": 43.5,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -90,7 +90,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+0.8% APR)."
+      "action": "Moderate derivatives bias (+0.3% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -114,9 +114,9 @@
     },
     "crypto_leverage": {
       "score": 58,
-      "btc_funding_apr": 0.8,
-      "btc_oi_mil": 2172.8,
-      "btc_24h_change_pct": 1.74,
+      "btc_funding_apr": 0.3,
+      "btc_oi_mil": 2177.0,
+      "btc_24h_change_pct": 1.85,
       "dvol_index": 68.6,
       "funding_stress": 20,
       "dvol_stress": 69,
@@ -150,10 +150,10 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 3,
+      "score": 14,
       "wiki_z": 0.22,
       "wiki_articles_ok": 4,
-      "border_wait_m": 5,
+      "border_wait_m": 45,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
@@ -169,9 +169,9 @@
     },
     "crypto_247": {
       "score": 58,
-      "btc_funding_apr": 0.8,
-      "btc_oi_mil": 2172.8,
-      "btc_24h_change_pct": 1.74,
+      "btc_funding_apr": 0.3,
+      "btc_oi_mil": 2177.0,
+      "btc_24h_change_pct": 1.85,
       "dvol_index": 68.6,
       "funding_stress": 20,
       "dvol_stress": 69,
@@ -205,10 +205,10 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 3,
+      "score": 14,
       "wiki_z": 0.22,
       "wiki_articles_ok": 4,
-      "border_wait_m": 5,
+      "border_wait_m": 45,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
