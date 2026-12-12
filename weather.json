@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-12 07:30 UTC",
-  "generated_at": "2026-12-12T07:30:46Z",
-  "valid_until": "2026-12-12T10:00:46Z",
+  "timestamp": "2026-12-12 07:45 UTC",
+  "generated_at": "2026-12-12T07:45:35Z",
+  "valid_until": "2026-12-12T10:15:35Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 2.6,
+  "run_duration_seconds": 2.34,
   "symbol": "⛅",
   "composite_score": 42,
   "composite_raw": 42.75,
@@ -68,20 +68,20 @@
     "candidate_status": "CAUTION",
     "required_runs": 2,
     "cold_start": false,
-    "confirmed_runs": 1,
-    "recovering": true,
-    "recovery_target": "CAUTION",
-    "status_changed": false,
-    "market_status": "PAUSED",
+    "confirmed_runs": 2,
+    "recovering": false,
+    "recovery_target": null,
+    "status_changed": true,
+    "market_status": "CAUTION",
     "clean_runs": 2
   },
   "tactical_posture": {
     "grid_bots": {
-      "status": "PAUSED",
-      "color": "#ff0033",
-      "action": "Staying paused: recovery pending (1/2 confirmations).",
-      "hysteresis": true,
-      "confirmed_runs": 1
+      "status": "CAUTION",
+      "color": "#ffcc00",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 42.8 >= 35, VIX 23.25 >= 20, crypto 57 >= 40).",
+      "hysteresis": false,
+      "confirmed_runs": 2
     },
     "dip_buying": {
       "status": "DEFENSIVE",
@@ -116,8 +116,8 @@
     "crypto_leverage": {
       "score": 57,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2164.1,
-      "btc_24h_change_pct": 1.55,
+      "btc_oi_mil": 2164.3,
+      "btc_24h_change_pct": 2.28,
       "dvol_index": 68.2,
       "funding_stress": 8,
       "dvol_stress": 68,
@@ -171,8 +171,8 @@
     "crypto_247": {
       "score": 57,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2164.1,
-      "btc_24h_change_pct": 1.55,
+      "btc_oi_mil": 2164.3,
+      "btc_24h_change_pct": 2.28,
       "dvol_index": 68.2,
       "funding_stress": 8,
       "dvol_stress": 68,
