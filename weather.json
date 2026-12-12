@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-12 07:45 UTC",
-  "generated_at": "2026-12-12T07:45:35Z",
-  "valid_until": "2026-12-12T10:15:35Z",
+  "timestamp": "2026-12-12 08:00 UTC",
+  "generated_at": "2026-12-12T08:00:58Z",
+  "valid_until": "2026-12-12T10:30:58Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 2.34,
+  "run_duration_seconds": 2.73,
   "symbol": "⛅",
   "composite_score": 42,
   "composite_raw": 42.75,
@@ -64,14 +64,14 @@
     }
   },
   "transition": {
-    "previous_status": "PAUSED",
+    "previous_status": "CAUTION",
     "candidate_status": "CAUTION",
     "required_runs": 2,
     "cold_start": false,
-    "confirmed_runs": 2,
+    "confirmed_runs": 0,
     "recovering": false,
     "recovery_target": null,
-    "status_changed": true,
+    "status_changed": false,
     "market_status": "CAUTION",
     "clean_runs": 2
   },
@@ -81,7 +81,7 @@
       "color": "#ffcc00",
       "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 42.8 >= 35, VIX 23.25 >= 20, crypto 57 >= 40).",
       "hysteresis": false,
-      "confirmed_runs": 2
+      "confirmed_runs": 0
     },
     "dip_buying": {
       "status": "DEFENSIVE",
@@ -116,9 +116,9 @@
     "crypto_leverage": {
       "score": 57,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2164.3,
-      "btc_24h_change_pct": 2.28,
-      "dvol_index": 68.2,
+      "btc_oi_mil": 2157.5,
+      "btc_24h_change_pct": 2.61,
+      "dvol_index": 68.1,
       "funding_stress": 8,
       "dvol_stress": 68,
       "price_shock_stress": 0,
@@ -171,9 +171,9 @@
     "crypto_247": {
       "score": 57,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2164.3,
-      "btc_24h_change_pct": 2.28,
-      "dvol_index": 68.2,
+      "btc_oi_mil": 2157.5,
+      "btc_24h_change_pct": 2.61,
+      "dvol_index": 68.1,
       "funding_stress": 8,
       "dvol_stress": 68,
       "price_shock_stress": 0,
