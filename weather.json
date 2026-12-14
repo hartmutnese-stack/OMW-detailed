@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-14 20:30 UTC",
-  "generated_at": "2026-12-14T20:30:52Z",
-  "valid_until": "2026-12-14T23:00:52Z",
+  "timestamp": "2026-12-14 20:45 UTC",
+  "generated_at": "2026-12-14T20:45:43Z",
+  "valid_until": "2026-12-14T23:15:43Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.82,
+  "run_duration_seconds": 4.52,
   "symbol": "⛅",
   "composite_score": 39,
   "composite_raw": 39.0,
@@ -78,7 +78,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 39.0 >= 35, VIX 24.02 >= 20, crypto 52 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 39.0 >= 35, VIX 24.09 >= 20, crypto 52 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -106,8 +106,8 @@
   "pillars": {
     "market_volatility": {
       "score": 39,
-      "vix": 24.02,
-      "move_index": 92.35,
+      "vix": 24.09,
+      "move_index": 92.34,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -115,9 +115,9 @@
     "crypto_leverage": {
       "score": 52,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2181.9,
-      "btc_24h_change_pct": -2.87,
-      "dvol_index": 65.8,
+      "btc_oi_mil": 2191.6,
+      "btc_24h_change_pct": -2.84,
+      "dvol_index": 65.7,
       "funding_stress": 8,
       "dvol_stress": 62,
       "price_shock_stress": 10,
@@ -161,8 +161,8 @@
     },
     "market_implied": {
       "score": 39,
-      "vix": 24.02,
-      "move_index": 92.35,
+      "vix": 24.09,
+      "move_index": 92.34,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -170,9 +170,9 @@
     "crypto_247": {
       "score": 52,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2181.9,
-      "btc_24h_change_pct": -2.87,
-      "dvol_index": 65.8,
+      "btc_oi_mil": 2191.6,
+      "btc_24h_change_pct": -2.84,
+      "dvol_index": 65.7,
       "funding_stress": 8,
       "dvol_stress": 62,
       "price_shock_stress": 10,
