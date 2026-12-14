@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-14 18:01 UTC",
-  "generated_at": "2026-12-14T18:01:01Z",
-  "valid_until": "2026-12-14T20:31:01Z",
+  "timestamp": "2026-12-14 18:15 UTC",
+  "generated_at": "2026-12-14T18:15:42Z",
+  "valid_until": "2026-12-14T20:45:42Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.17,
+  "run_duration_seconds": 5.84,
   "symbol": "⛅",
   "composite_score": 41,
   "composite_raw": 41.25,
-  "composite_weighted": 35.95,
+  "composite_weighted": 36.15,
   "storm_floor": 41.25,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -78,7 +78,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 41.2 >= 35, VIX 24.07 >= 20, crypto 55 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 41.2 >= 35, VIX 24.48 >= 20, crypto 55 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -105,9 +105,9 @@
   },
   "pillars": {
     "market_volatility": {
-      "score": 39,
-      "vix": 24.07,
-      "move_index": 91.71,
+      "score": 40,
+      "vix": 24.48,
+      "move_index": 91.67,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -115,12 +115,12 @@
     "crypto_leverage": {
       "score": 55,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2190.3,
-      "btc_24h_change_pct": -3.0,
-      "dvol_index": 67.0,
+      "btc_oi_mil": 2193.4,
+      "btc_24h_change_pct": -3.05,
+      "dvol_index": 66.8,
       "funding_stress": 8,
       "dvol_stress": 65,
-      "price_shock_stress": 12,
+      "price_shock_stress": 13,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -160,9 +160,9 @@
       "cbp_fallback": false
     },
     "market_implied": {
-      "score": 39,
-      "vix": 24.07,
-      "move_index": 91.71,
+      "score": 40,
+      "vix": 24.48,
+      "move_index": 91.67,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -170,12 +170,12 @@
     "crypto_247": {
       "score": 55,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2190.3,
-      "btc_24h_change_pct": -3.0,
-      "dvol_index": 67.0,
+      "btc_oi_mil": 2193.4,
+      "btc_24h_change_pct": -3.05,
+      "dvol_index": 66.8,
       "funding_stress": 8,
       "dvol_stress": 65,
-      "price_shock_stress": 12,
+      "price_shock_stress": 13,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
