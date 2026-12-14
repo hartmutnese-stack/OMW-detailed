@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-14 07:15 UTC",
-  "generated_at": "2026-12-14T07:15:44Z",
-  "valid_until": "2026-12-14T09:45:44Z",
+  "timestamp": "2026-12-14 07:30 UTC",
+  "generated_at": "2026-12-14T07:30:50Z",
+  "valid_until": "2026-12-14T10:00:50Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.67,
+  "run_duration_seconds": 3.33,
   "symbol": "⛅",
   "composite_score": 39,
-  "composite_raw": 39.0,
-  "composite_weighted": 33.85,
-  "storm_floor": 39.0,
+  "composite_raw": 39.75,
+  "composite_weighted": 34.05,
+  "storm_floor": 39.75,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
   "display_score": 39,
@@ -79,7 +79,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 39.0 >= 35, VIX 23.25 >= 20, crypto 52 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 39.8 >= 35, VIX 23.25 >= 20, crypto 53 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -91,7 +91,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+1.2% APR)."
+      "action": "Moderate derivatives bias (+4.1% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -114,14 +114,14 @@
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 52,
-      "btc_funding_apr": 1.2,
-      "btc_oi_mil": 2081.6,
-      "btc_24h_change_pct": -1.92,
-      "dvol_index": 65.8,
-      "funding_stress": 19,
-      "dvol_stress": 62,
-      "price_shock_stress": 0,
+      "score": 53,
+      "btc_funding_apr": 4.1,
+      "btc_oi_mil": 2109.0,
+      "btc_24h_change_pct": -2.5,
+      "dvol_index": 66.2,
+      "funding_stress": 16,
+      "dvol_stress": 63,
+      "price_shock_stress": 6,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -169,14 +169,14 @@
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 52,
-      "btc_funding_apr": 1.2,
-      "btc_oi_mil": 2081.6,
-      "btc_24h_change_pct": -1.92,
-      "dvol_index": 65.8,
-      "funding_stress": 19,
-      "dvol_stress": 62,
-      "price_shock_stress": 0,
+      "score": 53,
+      "btc_funding_apr": 4.1,
+      "btc_oi_mil": 2109.0,
+      "btc_24h_change_pct": -2.5,
+      "dvol_index": 66.2,
+      "funding_stress": 16,
+      "dvol_stress": 63,
+      "price_shock_stress": 6,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
