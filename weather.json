@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-14 22:15 UTC",
-  "generated_at": "2026-12-14T22:15:40Z",
-  "valid_until": "2026-12-15T00:45:40Z",
+  "timestamp": "2026-12-14 22:30 UTC",
+  "generated_at": "2026-12-14T22:30:49Z",
+  "valid_until": "2026-12-15T01:00:49Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.89,
+  "run_duration_seconds": 2.68,
   "symbol": "⛅",
   "composite_score": 40,
   "composite_raw": 40.5,
-  "composite_weighted": 39.3,
+  "composite_weighted": 38.85,
   "storm_floor": 40.5,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -90,12 +90,12 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+0.1% APR)."
+      "action": "Moderate derivatives bias (-5.4% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Normal short volume share on SPY (47.0%)."
+      "action": "Normal short volume share on SPY (40.3%)."
     },
     "collateral": {
       "status": "STABLE",
@@ -114,21 +114,21 @@
     },
     "crypto_leverage": {
       "score": 54,
-      "btc_funding_apr": 0.1,
-      "btc_oi_mil": 2138.2,
-      "btc_24h_change_pct": -2.97,
-      "dvol_index": 66.4,
-      "funding_stress": 21,
+      "btc_funding_apr": -5.4,
+      "btc_oi_mil": 2142.8,
+      "btc_24h_change_pct": -2.95,
+      "dvol_index": 66.5,
+      "funding_stress": 27,
       "dvol_stress": 64,
-      "price_shock_stress": 12,
+      "price_shock_stress": 11,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "short_volume": {
-      "score": 3,
-      "spy_short_volume_ratio": 47.0,
-      "report_date": "20261211",
+      "score": 0,
+      "spy_short_volume_ratio": 40.3,
+      "report_date": "20261214",
       "fallback": false
     },
     "dollar_liquidity": {
@@ -169,21 +169,21 @@
     },
     "crypto_247": {
       "score": 54,
-      "btc_funding_apr": 0.1,
-      "btc_oi_mil": 2138.2,
-      "btc_24h_change_pct": -2.97,
-      "dvol_index": 66.4,
-      "funding_stress": 21,
+      "btc_funding_apr": -5.4,
+      "btc_oi_mil": 2142.8,
+      "btc_24h_change_pct": -2.95,
+      "dvol_index": 66.5,
+      "funding_stress": 27,
       "dvol_stress": 64,
-      "price_shock_stress": 12,
+      "price_shock_stress": 11,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "dark_pool_finra": {
-      "score": 3,
-      "spy_short_volume_ratio": 47.0,
-      "report_date": "20261211",
+      "score": 0,
+      "spy_short_volume_ratio": 40.3,
+      "report_date": "20261214",
       "fallback": false
     },
     "liquidity_plumbing": {
