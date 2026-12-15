@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-15 16:01 UTC",
-  "generated_at": "2026-12-15T16:01:05Z",
-  "valid_until": "2026-12-15T18:31:05Z",
+  "timestamp": "2026-12-15 16:15 UTC",
+  "generated_at": "2026-12-15T16:15:41Z",
+  "valid_until": "2026-12-15T18:45:41Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.13,
+  "run_duration_seconds": 6.13,
   "symbol": "⛅",
   "composite_score": 47,
   "composite_raw": 47.25,
-  "composite_weighted": 39.85,
+  "composite_weighted": 40.45,
   "storm_floor": 47.25,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -90,7 +90,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+1.0% APR)."
+      "action": "Neutral baseline funding (+9.0% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -105,22 +105,22 @@
   },
   "pillars": {
     "market_volatility": {
-      "score": 41,
-      "vix": 25.05,
-      "move_index": 92.15,
+      "score": 42,
+      "vix": 25.31,
+      "move_index": 92.16,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_leverage": {
       "score": 63,
-      "btc_funding_apr": 1.0,
-      "btc_oi_mil": 2045.7,
-      "btc_24h_change_pct": -4.38,
-      "dvol_index": 70.7,
-      "funding_stress": 19,
+      "btc_funding_apr": 9.0,
+      "btc_oi_mil": 2048.6,
+      "btc_24h_change_pct": -4.75,
+      "dvol_index": 70.8,
+      "funding_stress": 10,
       "dvol_stress": 75,
-      "price_shock_stress": 29,
+      "price_shock_stress": 34,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -150,32 +150,32 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 4,
+      "score": 8,
       "wiki_z": 0.23,
       "wiki_articles_ok": 4,
-      "border_wait_m": 20,
+      "border_wait_m": 30,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
     },
     "market_implied": {
-      "score": 41,
-      "vix": 25.05,
-      "move_index": 92.15,
+      "score": 42,
+      "vix": 25.31,
+      "move_index": 92.16,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_247": {
       "score": 63,
-      "btc_funding_apr": 1.0,
-      "btc_oi_mil": 2045.7,
-      "btc_24h_change_pct": -4.38,
-      "dvol_index": 70.7,
-      "funding_stress": 19,
+      "btc_funding_apr": 9.0,
+      "btc_oi_mil": 2048.6,
+      "btc_24h_change_pct": -4.75,
+      "dvol_index": 70.8,
+      "funding_stress": 10,
       "dvol_stress": 75,
-      "price_shock_stress": 29,
+      "price_shock_stress": 34,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -205,10 +205,10 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 4,
+      "score": 8,
       "wiki_z": 0.23,
       "wiki_articles_ok": 4,
-      "border_wait_m": 20,
+      "border_wait_m": 30,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
