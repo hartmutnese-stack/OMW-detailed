@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-15 19:15 UTC",
-  "generated_at": "2026-12-15T19:15:41Z",
-  "valid_until": "2026-12-15T21:45:41Z",
+  "timestamp": "2026-12-15 19:30 UTC",
+  "generated_at": "2026-12-15T19:30:52Z",
+  "valid_until": "2026-12-15T22:00:52Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 5.53,
+  "run_duration_seconds": 3.98,
   "symbol": "⛅",
   "composite_score": 46,
   "composite_raw": 46.5,
-  "composite_weighted": 40.85,
+  "composite_weighted": 40.65,
   "storm_floor": 46.5,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -105,9 +105,9 @@
   },
   "pillars": {
     "market_volatility": {
-      "score": 42,
-      "vix": 24.95,
-      "move_index": 93.12,
+      "score": 41,
+      "vix": 24.76,
+      "move_index": 93.16,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -115,12 +115,12 @@
     "crypto_leverage": {
       "score": 62,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2167.9,
-      "btc_24h_change_pct": -2.62,
+      "btc_oi_mil": 2183.8,
+      "btc_24h_change_pct": -2.22,
       "dvol_index": 69.8,
       "funding_stress": 8,
       "dvol_stress": 73,
-      "price_shock_stress": 7,
+      "price_shock_stress": 2,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -160,9 +160,9 @@
       "cbp_fallback": false
     },
     "market_implied": {
-      "score": 42,
-      "vix": 24.95,
-      "move_index": 93.12,
+      "score": 41,
+      "vix": 24.76,
+      "move_index": 93.16,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -170,12 +170,12 @@
     "crypto_247": {
       "score": 62,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2167.9,
-      "btc_24h_change_pct": -2.62,
+      "btc_oi_mil": 2183.8,
+      "btc_24h_change_pct": -2.22,
       "dvol_index": 69.8,
       "funding_stress": 8,
       "dvol_stress": 73,
-      "price_shock_stress": 7,
+      "price_shock_stress": 2,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
