@@ -1,30 +1,30 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.7.3
- 2026-12-15 23:15 UTC // COMPLETE // VALID UNTIL 2026-12-16T01:45:38Z
+ 2026-12-15 23:30 UTC // COMPLETE // VALID UNTIL 2026-12-16T02:00:54Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
  NOTICE: Purely heuristic. Not an investment signal, solicitation, or advice.
 
- OVERALL STATUS : SQUALL / DOWNPOUR [Score: 50/100]
- STORM FLOOR    : active, set by crypto_leverage (weighted 36.35, floor 50.25)
+ OVERALL STATUS : SQUALL / DOWNPOUR [Score: 52/100]
+ STORM FLOOR    : active, set by crypto_leverage (weighted 33.65, floor 52.5)
  DATA QUALITY   : HIGH [100/100]
  CURRENT REGIME : Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing.
 
  --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---
- [*] GRID BOTS    : PAUSED -> Dislocation risk elevated (overall 50.2, vol 43, crypto 67). Reference: pause new grid bids.
+ [*] GRID BOTS    : PAUSED -> Dislocation risk elevated (overall 52.5, vol 43, crypto 70). Reference: pause new grid bids.
  [*] DIP BUYING   : DEFENSIVE -> Support looks fragile; falling-knife risk is elevated.
- [*] CRYPTO PERPS : HEAVY SHORT -> Negative perp funding (-14.5% APR). Potential short squeeze.
+ [*] CRYPTO PERPS : HEAVY SHORT -> Negative perp funding (-16.8% APR). Potential short squeeze.
  [*] SHORT VOLUME : NOMINAL -> Normal short volume share on SPY (48.7%).
  [*] COLLATERAL   : WATCH -> Swap operations quiet, but overall market friction is elevated.
 
  --- 6 PILLARS ---
  [1] Market Volatility : Score 43/100 (VIX: 25.4 | MOVE: 92.6)
- [2] Crypto Leverage   : Score 67/100 (Funding: -14.5% APR | DVOL: 72.2% | BTC 24h: -1.2%)
+ [2] Crypto Leverage   : Score 70/100 (Funding: -16.8% APR | DVOL: 73.4% | BTC 24h: -2.8%)
  [3] Short Volume      : Score 11/100 (Short ratio: 48.7% (20261215))
  [4] Dollar Liquidity  : Score 13/100 (TGA: $847.8B | Swaps: $0.0B)
- [5] Credit Stress     : Score 58/100 (Filings: 20)
+ [5] Credit Stress     : Score 36/100 (Filings: 15)
  [6] Odds and Ends     : Score 14/100 (Wiki Z: +0.23σ | Border: 45m)
 
  API: curl -sL https://omw.hartmut-nese.workers.dev/weather.json
