@@ -1,7 +1,7 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.7.3
- 2026-12-15 19:01 UTC // COMPLETE // VALID UNTIL 2026-12-15T21:31:09Z
+ 2026-12-15 19:15 UTC // COMPLETE // VALID UNTIL 2026-12-15T21:45:41Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
@@ -20,8 +20,8 @@
  [*] COLLATERAL   : STABLE -> No meaningful central bank swap operations.
 
  --- 6 PILLARS ---
- [1] Market Volatility : Score 42/100 (VIX: 25.2 | MOVE: 92.17)
- [2] Crypto Leverage   : Score 62/100 (Funding: +11.0% APR | DVOL: 70.1% | BTC 24h: -2.9%)
+ [1] Market Volatility : Score 42/100 (VIX: 24.95 | MOVE: 93.12)
+ [2] Crypto Leverage   : Score 62/100 (Funding: +11.0% APR | DVOL: 69.8% | BTC 24h: -2.6%)
  [3] Short Volume      : Score 0/100 (Short ratio: 40.3% (20261214))
  [4] Dollar Liquidity  : Score 70/100 (TGA: $811.4B | Swaps: $0.0B)
  [5] Credit Stress     : Score 31/100 (Filings: 14)
