@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-16 21:31 UTC",
-  "generated_at": "2026-12-16T21:31:01Z",
-  "valid_until": "2026-12-17T00:01:01Z",
+  "timestamp": "2026-12-16 21:45 UTC",
+  "generated_at": "2026-12-16T21:45:39Z",
+  "valid_until": "2026-12-17T00:15:39Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.52,
+  "run_duration_seconds": 4.13,
   "symbol": "🌧️",
   "composite_score": 54,
   "composite_raw": 54.0,
-  "composite_weighted": 45.7,
+  "composite_weighted": 46.3,
   "storm_floor": 54.0,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -115,12 +115,12 @@
     "crypto_leverage": {
       "score": 72,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2179.5,
-      "btc_24h_change_pct": -2.88,
-      "dvol_index": 74.6,
+      "btc_oi_mil": 2228.9,
+      "btc_24h_change_pct": -2.8,
+      "dvol_index": 74.4,
       "funding_stress": 8,
       "dvol_stress": 85,
-      "price_shock_stress": 10,
+      "price_shock_stress": 9,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -143,9 +143,9 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 49,
-      "sec_8k_filings": 18,
-      "sec_8k_item_204": 7,
+      "score": 53,
+      "sec_8k_filings": 19,
+      "sec_8k_item_204": 8,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
@@ -170,12 +170,12 @@
     "crypto_247": {
       "score": 72,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2179.5,
-      "btc_24h_change_pct": -2.88,
-      "dvol_index": 74.6,
+      "btc_oi_mil": 2228.9,
+      "btc_24h_change_pct": -2.8,
+      "dvol_index": 74.4,
       "funding_stress": 8,
       "dvol_stress": 85,
-      "price_shock_stress": 10,
+      "price_shock_stress": 9,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -198,9 +198,9 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 49,
-      "sec_8k_filings": 18,
-      "sec_8k_item_204": 7,
+      "score": 53,
+      "sec_8k_filings": 19,
+      "sec_8k_item_204": 8,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
