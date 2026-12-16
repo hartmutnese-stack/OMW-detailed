@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-16 18:30 UTC",
-  "generated_at": "2026-12-16T18:30:51Z",
-  "valid_until": "2026-12-16T21:00:51Z",
+  "timestamp": "2026-12-16 18:45 UTC",
+  "generated_at": "2026-12-16T18:45:41Z",
+  "valid_until": "2026-12-16T21:15:41Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 2.95,
+  "run_duration_seconds": 3.45,
   "symbol": "🌧️",
   "composite_score": 63,
   "composite_raw": 63.75,
-  "composite_weighted": 37.1,
+  "composite_weighted": 37.3,
   "storm_floor": 63.75,
   "storm_floor_active": true,
   "storm_driver": "crypto_leverage",
@@ -106,8 +106,8 @@
   "pillars": {
     "market_volatility": {
       "score": 36,
-      "vix": 24.06,
-      "move_index": 86.99,
+      "vix": 24.08,
+      "move_index": 87.05,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -115,12 +115,12 @@
     "crypto_leverage": {
       "score": 85,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2016.2,
-      "btc_24h_change_pct": -6.03,
-      "dvol_index": 81.7,
+      "btc_oi_mil": 2076.7,
+      "btc_24h_change_pct": -5.02,
+      "dvol_index": 81.3,
       "funding_stress": 8,
       "dvol_stress": 100,
-      "price_shock_stress": 50,
+      "price_shock_stress": 37,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -150,10 +150,10 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 13,
+      "score": 15,
       "wiki_z": 0.19,
       "wiki_articles_ok": 4,
-      "border_wait_m": 45,
+      "border_wait_m": 50,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
@@ -161,8 +161,8 @@
     },
     "market_implied": {
       "score": 36,
-      "vix": 24.06,
-      "move_index": 86.99,
+      "vix": 24.08,
+      "move_index": 87.05,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
@@ -170,12 +170,12 @@
     "crypto_247": {
       "score": 85,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2016.2,
-      "btc_24h_change_pct": -6.03,
-      "dvol_index": 81.7,
+      "btc_oi_mil": 2076.7,
+      "btc_24h_change_pct": -5.02,
+      "dvol_index": 81.3,
       "funding_stress": 8,
       "dvol_stress": 100,
-      "price_shock_stress": 50,
+      "price_shock_stress": 37,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -205,10 +205,10 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 13,
+      "score": 15,
       "wiki_z": 0.19,
       "wiki_articles_ok": 4,
-      "border_wait_m": 45,
+      "border_wait_m": 50,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
