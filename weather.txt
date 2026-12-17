@@ -1,19 +1,19 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.7.3
- 2026-12-16 23:45 UTC // COMPLETE // VALID UNTIL 2026-12-17T02:15:38Z
+ 2026-12-17 00:01 UTC // COMPLETE // VALID UNTIL 2026-12-17T02:31:12Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
  NOTICE: Purely heuristic. Not an investment signal, solicitation, or advice.
 
- OVERALL STATUS : SQUALL / DOWNPOUR [Score: 54/100]
- STORM FLOOR    : active, set by crypto_leverage (weighted 44.65, floor 54.0)
+ OVERALL STATUS : SQUALL / DOWNPOUR [Score: 53/100]
+ STORM FLOOR    : active, set by crypto_leverage (weighted 44.55, floor 53.25)
  DATA QUALITY   : HIGH [100/100]
  CURRENT REGIME : Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing.
 
  --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---
- [*] GRID BOTS    : PAUSED -> Dislocation risk elevated (overall 54.0, vol 35, crypto 72). Reference: pause new grid bids.
+ [*] GRID BOTS    : PAUSED -> Dislocation risk elevated (overall 53.2, vol 35, crypto 71). Reference: pause new grid bids.
  [*] DIP BUYING   : DEFENSIVE -> Support looks fragile; falling-knife risk is elevated.
  [*] CRYPTO PERPS : NOMINAL -> Neutral baseline funding (+11.0% APR).
  [*] SHORT VOLUME : NOMINAL -> Normal short volume share on SPY (46.2%).
@@ -21,11 +21,11 @@
 
  --- 6 PILLARS ---
  [1] Market Volatility : Score 35/100 (VIX: 23.77 | MOVE: 86.56)
- [2] Crypto Leverage   : Score 72/100 (Funding: +11.0% APR | DVOL: 74.3% | BTC 24h: -1.0%)
+ [2] Crypto Leverage   : Score 71/100 (Funding: +11.0% APR | DVOL: 74.0% | BTC 24h: -0.5%)
  [3] Short Volume      : Score 0/100 (Short ratio: 46.2% (20261216))
  [4] Dollar Liquidity  : Score 70/100 (TGA: $935.7B | Swaps: $0.0B)
  [5] Credit Stress     : Score 53/100 (Filings: 19)
- [6] Odds and Ends     : Score 13/100 (Wiki Z: +0.19σ | Border: 45m)
+ [6] Odds and Ends     : Score 14/100 (Wiki Z: +0.2σ | Border: 45m)
 
  API: curl -sL https://omw.hartmut-nese.workers.dev/weather.json
  REPO: https://github.com/hartmutnese-stack/OMW-detailed
