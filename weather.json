@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-18 22:15 UTC",
-  "generated_at": "2026-12-18T22:15:43Z",
-  "valid_until": "2026-12-19T00:45:43Z",
+  "timestamp": "2026-12-18 22:30 UTC",
+  "generated_at": "2026-12-18T22:30:52Z",
+  "valid_until": "2026-12-19T01:00:52Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.72,
-  "symbol": "⛅",
-  "composite_score": 42,
-  "composite_raw": 42.8,
-  "composite_weighted": 42.8,
+  "run_duration_seconds": 2.73,
+  "symbol": "🌧️",
+  "composite_score": 53,
+  "composite_raw": 53.15,
+  "composite_weighted": 53.15,
   "storm_floor": 38.25,
   "storm_floor_active": false,
   "storm_driver": null,
-  "display_score": 42,
-  "status": "SCATTERED CLOUDS",
-  "desc": "Operational noise within standard ranges. No immediate systemic fracture.",
-  "color": "#ffcc00",
+  "display_score": 53,
+  "status": "SQUALL / DOWNPOUR",
+  "desc": "Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing.",
+  "color": "#ff6600",
   "data_quality": {
     "status": "HIGH",
     "score": 100,
@@ -78,7 +78,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 42.8 >= 35, crypto 51 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 53.1 >= 35, crypto 51 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -93,14 +93,14 @@
       "action": "Neutral baseline funding (+11.0% APR)."
     },
     "dark_pool": {
-      "status": "ELEVATED",
-      "color": "#ffcc00",
-      "action": "Elevated short volume share on SPY (53.1%)."
+      "status": "HIGH",
+      "color": "#ff0033",
+      "action": "High short volume share on SPY (62.4%)."
     },
     "collateral": {
-      "status": "STABLE",
-      "color": "#00ff66",
-      "action": "No meaningful central bank swap operations."
+      "status": "WATCH",
+      "color": "#ffcc00",
+      "action": "Swap operations quiet, but overall market friction is elevated."
     }
   },
   "pillars": {
@@ -115,9 +115,9 @@
     "crypto_leverage": {
       "score": 51,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2213.7,
-      "btc_24h_change_pct": 0.32,
-      "dvol_index": 65.3,
+      "btc_oi_mil": 2191.0,
+      "btc_24h_change_pct": 0.15,
+      "dvol_index": 65.5,
       "funding_stress": 8,
       "dvol_stress": 61,
       "price_shock_stress": 0,
@@ -126,9 +126,9 @@
       "dvol_fallback": false
     },
     "short_volume": {
-      "score": 33,
-      "spy_short_volume_ratio": 53.1,
-      "report_date": "20261217",
+      "score": 80,
+      "spy_short_volume_ratio": 62.4,
+      "report_date": "20261218",
       "fallback": false
     },
     "dollar_liquidity": {
@@ -143,8 +143,8 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 53,
-      "sec_8k_filings": 19,
+      "score": 75,
+      "sec_8k_filings": 24,
       "sec_8k_item_204": 9,
       "sec_8k_item_204_complete": true,
       "fallback": false
@@ -170,9 +170,9 @@
     "crypto_247": {
       "score": 51,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2213.7,
-      "btc_24h_change_pct": 0.32,
-      "dvol_index": 65.3,
+      "btc_oi_mil": 2191.0,
+      "btc_24h_change_pct": 0.15,
+      "dvol_index": 65.5,
       "funding_stress": 8,
       "dvol_stress": 61,
       "price_shock_stress": 0,
@@ -181,9 +181,9 @@
       "dvol_fallback": false
     },
     "dark_pool_finra": {
-      "score": 33,
-      "spy_short_volume_ratio": 53.1,
-      "report_date": "20261217",
+      "score": 80,
+      "spy_short_volume_ratio": 62.4,
+      "report_date": "20261218",
       "fallback": false
     },
     "liquidity_plumbing": {
@@ -198,8 +198,8 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 53,
-      "sec_8k_filings": 19,
+      "score": 75,
+      "sec_8k_filings": 24,
       "sec_8k_item_204": 9,
       "sec_8k_item_204_complete": true,
       "fallback": false
