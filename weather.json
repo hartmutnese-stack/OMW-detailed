@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-19 19:30 UTC",
-  "generated_at": "2026-12-19T19:30:52Z",
-  "valid_until": "2026-12-19T22:00:52Z",
+  "timestamp": "2026-12-19 19:45 UTC",
+  "generated_at": "2026-12-19T19:45:43Z",
+  "valid_until": "2026-12-19T22:15:43Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.08,
+  "run_duration_seconds": 4.02,
   "symbol": "🌧️",
   "composite_score": 52,
-  "composite_raw": 52.6,
-  "composite_weighted": 52.6,
+  "composite_raw": 52.8,
+  "composite_weighted": 52.8,
   "storm_floor": 41.25,
   "storm_floor_active": false,
   "storm_driver": null,
@@ -78,7 +78,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 52.6 >= 35, crypto 55 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 52.8 >= 35, crypto 55 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -115,8 +115,8 @@
     "crypto_leverage": {
       "score": 55,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2214.8,
-      "btc_24h_change_pct": 2.76,
+      "btc_oi_mil": 2229.8,
+      "btc_24h_change_pct": 2.92,
       "dvol_index": 67.0,
       "funding_stress": 8,
       "dvol_stress": 65,
@@ -150,10 +150,10 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 13,
+      "score": 15,
       "wiki_z": 0.28,
       "wiki_articles_ok": 4,
-      "border_wait_m": 40,
+      "border_wait_m": 45,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
@@ -170,8 +170,8 @@
     "crypto_247": {
       "score": 55,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2214.8,
-      "btc_24h_change_pct": 2.76,
+      "btc_oi_mil": 2229.8,
+      "btc_24h_change_pct": 2.92,
       "dvol_index": 67.0,
       "funding_stress": 8,
       "dvol_stress": 65,
@@ -205,10 +205,10 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 13,
+      "score": 15,
       "wiki_z": 0.28,
       "wiki_articles_ok": 4,
-      "border_wait_m": 40,
+      "border_wait_m": 45,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
