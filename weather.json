@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-21 04:31 UTC",
-  "generated_at": "2026-12-21T04:31:08Z",
-  "valid_until": "2026-12-21T07:01:08Z",
+  "timestamp": "2026-12-21 04:45 UTC",
+  "generated_at": "2026-12-21T04:45:46Z",
+  "valid_until": "2026-12-21T07:15:46Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.74,
+  "run_duration_seconds": 3.73,
   "symbol": "🌧️",
   "composite_score": 53,
   "composite_raw": 53.0,
@@ -89,9 +89,9 @@
       "action": "Support looks fragile; falling-knife risk is elevated."
     },
     "crypto_perps": {
-      "status": "HEAVY SHORT",
-      "color": "#ff6600",
-      "action": "Negative perp funding (-7.7% APR). Potential short squeeze."
+      "status": "NOMINAL",
+      "color": "#00ff66",
+      "action": "Moderate derivatives bias (-5.4% APR)."
     },
     "dark_pool": {
       "status": "HIGH",
@@ -115,11 +115,11 @@
     },
     "crypto_leverage": {
       "score": 60,
-      "btc_funding_apr": -7.7,
-      "btc_oi_mil": 2102.7,
-      "btc_24h_change_pct": -1.79,
-      "dvol_index": 69.0,
-      "funding_stress": 31,
+      "btc_funding_apr": -5.4,
+      "btc_oi_mil": 2094.4,
+      "btc_24h_change_pct": -1.63,
+      "dvol_index": 69.2,
+      "funding_stress": 27,
       "dvol_stress": 71,
       "price_shock_stress": 0,
       "fallback": false,
@@ -170,11 +170,11 @@
     },
     "crypto_247": {
       "score": 60,
-      "btc_funding_apr": -7.7,
-      "btc_oi_mil": 2102.7,
-      "btc_24h_change_pct": -1.79,
-      "dvol_index": 69.0,
-      "funding_stress": 31,
+      "btc_funding_apr": -5.4,
+      "btc_oi_mil": 2094.4,
+      "btc_24h_change_pct": -1.63,
+      "dvol_index": 69.2,
+      "funding_stress": 27,
       "dvol_stress": 71,
       "price_shock_stress": 0,
       "fallback": false,
