@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "version": "3.7.3",
-  "timestamp": "2026-12-21 08:01 UTC",
-  "generated_at": "2026-12-21T08:01:02Z",
-  "valid_until": "2026-12-21T10:31:02Z",
+  "timestamp": "2026-12-21 08:15 UTC",
+  "generated_at": "2026-12-21T08:15:55Z",
+  "valid_until": "2026-12-21T10:45:55Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.02,
+  "run_duration_seconds": 1.83,
   "symbol": "🌧️",
-  "composite_score": 54,
-  "composite_raw": 54.6,
-  "composite_weighted": 54.6,
-  "storm_floor": 51.0,
+  "composite_score": 53,
+  "composite_raw": 53.0,
+  "composite_weighted": 53.0,
+  "storm_floor": 45.0,
   "storm_floor_active": false,
   "storm_driver": null,
-  "display_score": 54,
+  "display_score": 53,
   "status": "SQUALL / DOWNPOUR",
   "desc": "Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing.",
   "color": "#ff6600",
@@ -79,8 +79,8 @@
     "grid_bots": {
       "status": "PAUSED",
       "color": "#ff0033",
-      "action": "Dislocation risk elevated (overall 54.6, vol 22, crypto 68). Reference: pause new grid bids.",
-      "hysteresis": false,
+      "action": "Staying paused until overall, volatility, and crypto scores fall below 58.",
+      "hysteresis": true,
       "confirmed_runs": 0
     },
     "dip_buying": {
@@ -89,9 +89,9 @@
       "action": "Support looks fragile; falling-knife risk is elevated."
     },
     "crypto_perps": {
-      "status": "HEAVY SHORT",
-      "color": "#ff6600",
-      "action": "Negative perp funding (-17.6% APR). Potential short squeeze."
+      "status": "NOMINAL",
+      "color": "#00ff66",
+      "action": "Moderate derivatives bias (-3.5% APR)."
     },
     "dark_pool": {
       "status": "HIGH",
@@ -114,12 +114,12 @@
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 68,
-      "btc_funding_apr": -17.6,
-      "btc_oi_mil": 2101.7,
-      "btc_24h_change_pct": -1.39,
-      "dvol_index": 69.1,
-      "funding_stress": 66,
+      "score": 60,
+      "btc_funding_apr": -3.5,
+      "btc_oi_mil": 2096.7,
+      "btc_24h_change_pct": -2.0,
+      "dvol_index": 69.3,
+      "funding_stress": 25,
       "dvol_stress": 71,
       "price_shock_stress": 0,
       "fallback": false,
@@ -169,12 +169,12 @@
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 68,
-      "btc_funding_apr": -17.6,
-      "btc_oi_mil": 2101.7,
-      "btc_24h_change_pct": -1.39,
-      "dvol_index": 69.1,
-      "funding_stress": 66,
+      "score": 60,
+      "btc_funding_apr": -3.5,
+      "btc_oi_mil": 2096.7,
+      "btc_24h_change_pct": -2.0,
+      "dvol_index": 69.3,
+      "funding_stress": 25,
       "dvol_stress": 71,
       "price_shock_stress": 0,
       "fallback": false,
