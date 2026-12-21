@@ -2,7 +2,20 @@
 # -*- coding: utf-8 -*-
 """
 OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO
-Version: 3.8.0 (stdlib only)
+Version: 3.8.1 (stdlib only)
+
+Changes in 3.8.1 (on top of 3.8.0):
+  - Storm floor is a continuous ramp instead of peak * 0.75. Below STORM_FLOOR_START (40)
+    there is no floor, at a peak of 100 the floor is STORM_FLOOR_AT_MAX (75). Moderate
+    volatility (e.g. VIX ~25) no longer lifts the composite; acute shocks still do.
+    Applies to the composite and to the equity regime.
+  - The crypto pillar only counts with CRYPTO_FLOOR_SHARE (0.8) of its floor, so a BTC crash
+    alone tops out at 60 (rain) instead of 75 (systemic shock). The grid bot PAUSE logic still
+    uses the full crypto score.
+  - weather.txt / dashboard: "Wiki Z" is shown without the sigma sign, which was rendered as
+    mojibake when the text file was served without a UTF-8 charset.
+  - history.csv gets three new columns: composite_weighted, storm_floor, equity. An existing
+    file with the old header is migrated once (new columns stay empty for old rows).
 
 Changes in 3.8.0 (on top of 3.7.3):
   - Short volume pillar: averages up to the last 3 valid FINRA Reg SHO trading days so
@@ -15,27 +28,25 @@ Changes in 3.8.0 (on top of 3.7.3):
     so elevated crypto DVOL does not obscure pure equity/macro ETF conditions.
 
 Changes in 3.7.3 (on top of 3.7.2):
-  - A missing markPx/prevDayPx from Hyperliquid only switches the BTC price shock off. Before, the
-    price parse sat in the same try block as funding and open interest, so a missing price field
-    threw away good funding data and put the whole Hyperliquid feed on fallback.
-  - The middle time label of the history chart comes from the time axis. It used the middle
-    observation, which is wrong whenever the runs are unevenly spaced (GitHub delays scheduled runs).
-  - The documentation in this header is back.
+  - A missing markPx/prevDayPx from Hyperliquid only switches the BTC price shock off.
+  - The middle time label of the history chart comes from the time axis.
   - FRAGILITY_WIDGET is markup only. The script is fragility.js (same folder as index.html).
 
 Changes in 3.7.2:
   - BTC price shock: a 24h drop of more than SHOCK_FREE_DROP_PCT lifts the crypto pillar, up to
     100 at SHOCK_FULL_DROP_PCT. Only drops count. Switch off with OMW_PRICE_SHOCK=0.
   - The storm floor uses market volatility, the crypto pillar and swap line stress (not the
-    Treasury cash part of the dollar liquidity pillar, which moves on routine tax and settlement dates).
+    Treasury cash part of the dollar liquidity pillar).
   - 7-day history chart and table on the dashboard, link to history.csv.
 
 Changes in 3.7.0:
-  - Storm floor: composite = max(weighted average, strongest acute input * 0.75).
+  - Storm floor: composite = max(weighted average, floor from the strongest acute input).
   - Equity panic trigger: market volatility score >= 65 (stay until < 58) pauses grid bots.
   - Crypto pillar keeps at least 85 % of the stronger of funding stress and DVOL stress.
 
-Note on history.csv: the composite column is not comparable before and after 3.7.0 / 3.8.0.
+Notes on history.csv:
+  - The composite column is not comparable before and after 3.7.0, 3.8.0 and 3.8.1.
+  - Since 3.8.0 spy_svr holds the 3-day average, not the single newest day.
 
 Optional environment variables:
   OMW_CONTACT                  Contact for the User-Agent sent to SEC EDGAR and Wikimedia.
@@ -50,6 +61,7 @@ Optional environment variables:
 
 import csv
 import html as html_lib
+import io
 import json
 import math
 import os
@@ -89,7 +101,7 @@ def env_number(name, default, cast=float, minimum=None):
     return value
 
 
-VERSION = "3.8.0"
+VERSION = "3.8.1"
 SCHEMA_VERSION = 1
 BASE_URL = os.environ.get("OMW_BASE_URL", "https://omw.hartmut-nese.workers.dev").rstrip("/")
 REPO_URL = os.environ.get("OMW_REPO_URL", "https://github.com/hartmutnese-stack/OMW-detailed")
@@ -114,7 +126,11 @@ TGA_DRAIN_SLOPE = 0.85
 PRICE_SHOCK_ENABLED = os.environ.get("OMW_PRICE_SHOCK", "1").strip() != "0"
 SHOCK_FREE_DROP_PCT = 2.0
 SHOCK_FULL_DROP_PCT = 10.0
-STORM_FLOOR_FACTOR = 0.75
+
+# Storm floor ramp: no floor below STORM_FLOOR_START, STORM_FLOOR_AT_MAX at an input of 100
+STORM_FLOOR_START = 40.0
+STORM_FLOOR_AT_MAX = 75.0
+CRYPTO_FLOOR_SHARE = 0.8
 
 PAUSE_ENTER = 65.0
 PAUSE_STAY = 58.0
@@ -135,6 +151,7 @@ HISTORY_FILE = "history.csv"
 HISTORY_HEADER = [
     "timestamp", "composite", "vix", "move", "btc_funding", "dvol", "spy_svr",
     "tga_bal", "tga_flow", "swaps_b", "sec_8k", "wiki_z", "cbp_wait",
+    "composite_weighted", "storm_floor", "equity",
 ]
 
 WEIGHTS = {
@@ -1024,11 +1041,17 @@ def regime_meta(score_raw):
     return "⛈️", "SEVERE GALE / SYSTEMIC SHOCK", "#ff0033", "High alert: widespread dislocation across multiple operational feeds."
 
 
-def storm_floor_inputs(pillars):
+def storm_floor_value(peak):
+    """Continuous ramp: 0 up to STORM_FLOOR_START, STORM_FLOOR_AT_MAX at an input of 100."""
+    return clamp((peak - STORM_FLOOR_START) * STORM_FLOOR_AT_MAX / (100.0 - STORM_FLOOR_START))
+
+
+def storm_floor_candidates(pillars):
+    """Floor per acute input. The crypto pillar only counts with CRYPTO_FLOOR_SHARE."""
     return {
-        "market_volatility": pillars["market_volatility"]["score"],
-        "crypto_leverage": pillars["crypto_leverage"]["score"],
-        "swap_stress": pillars["dollar_liquidity"]["swap_score"],
+        "market_volatility": storm_floor_value(pillars["market_volatility"]["score"]),
+        "crypto_leverage": storm_floor_value(pillars["crypto_leverage"]["score"]) * CRYPTO_FLOOR_SHARE,
+        "swap_stress": storm_floor_value(pillars["dollar_liquidity"]["swap_score"]),
     }
 
 
@@ -1036,7 +1059,7 @@ def calculate_equity_regime(pillars, quality):
     weighted = sum(pillars[k]["score"] * w for k, w in EQUITY_WEIGHTS.items())
     mkt_score = pillars["market_volatility"]["score"]
     swap_score = pillars["dollar_liquidity"]["swap_score"]
-    floor = max(mkt_score, swap_score) * STORM_FLOOR_FACTOR
+    floor = storm_floor_value(max(mkt_score, swap_score))
     floor_active = floor > weighted
     driver = ("market_volatility" if mkt_score >= swap_score else "swap_stress") if floor_active else None
     raw = round(max(weighted, floor), 2)
@@ -1097,11 +1120,10 @@ def calculate_systemic_weather():
         "odds_and_ends": get_odds_and_ends(feed_health),
     }
     weighted = sum(pillars[k]["score"] * w for k, w in WEIGHTS.items())
-    acute = storm_floor_inputs(pillars)
-    core_peak = max(acute.values())
-    storm_floor = core_peak * STORM_FLOOR_FACTOR
+    floors = storm_floor_candidates(pillars)
+    storm_floor = max(floors.values())
     floor_active = storm_floor > weighted
-    storm_driver = max(acute, key=acute.get) if floor_active else None
+    storm_driver = max(floors, key=floors.get) if floor_active else None
     composite = round(max(weighted, storm_floor), 2)
     composite_score = int(math.floor(composite + 1e-9))
     fallback_flags = {k: v["fallback"] for k, v in pillars.items()}
@@ -1190,7 +1212,7 @@ def pillar_rows(p, feed_health):
         ("credit_stress", "Credit Stress", "SEC 8-K filings mentioning Item 2.04 (14 days)",
          f"Filings: {cs['sec_8k_filings']}"),
         ("odds_and_ends", "Odds and Ends", "Wikipedia crisis traffic (6%) + CBP Laredo truck waits (4%)",
-         f"Wiki Z: +{oe['wiki_z']}σ | Border: {border}"),
+         f"Wiki Z: +{oe['wiki_z']} | Border: {border}"),
     ]
     return [(key, title, feed, values, p[key]["score"], fb_tag(key, p[key], feed_health))
             for key, title, feed, values in rows]
@@ -1205,6 +1227,7 @@ def history_row(data):
     p = data["pillars"]
     mv, cl, sv = p["market_volatility"], p["crypto_leverage"], p["short_volume"]
     dl, cs, oe = p["dollar_liquidity"], p["credit_stress"], p["odds_and_ends"]
+    eq = data.get("equity_regime") or {}
     return [
         data["timestamp"], data["composite_raw"],
         blank_if(mv, "vix_fallback", "vix"), blank_if(mv, "move_fallback", "move_index"),
@@ -1214,7 +1237,23 @@ def history_row(data):
         blank_if(dl, "swaps_fallback", "swaps_billions"),
         blank_if(cs, "fallback", "sec_8k_filings"),
         blank_if(oe, "wiki_fallback", "wiki_z"), blank_if(oe, "cbp_fallback", "border_wait_m"),
+        data.get("composite_weighted", ""), data.get("storm_floor", ""), eq.get("score_raw", ""),
     ]
+
+
+def migrate_history_header():
+    """Rewrite a history.csv with an older (shorter) header once. New columns stay empty."""
+    with open(HISTORY_FILE, "r", encoding="utf-8", newline="") as f:
+        rows = list(csv.reader(f))
+    width = len(HISTORY_HEADER)
+    buf = io.StringIO()
+    writer = csv.writer(buf)
+    writer.writerow(HISTORY_HEADER)
+    for row in rows[1:]:
+        if row:
+            writer.writerow(row + [""] * (width - len(row)))
+    atomic_write(HISTORY_FILE, buf.getvalue())
+    return len(rows) - 1
 
 
 def append_history(data):
@@ -1225,7 +1264,11 @@ def append_history(data):
             reader = csv.reader(f)
             header = next(reader, None)
             rows_before = sum(1 for _ in reader)
-        if header != HISTORY_HEADER:
+        if header and header != HISTORY_HEADER and len(header) < len(HISTORY_HEADER) \
+                and header == HISTORY_HEADER[:len(header)]:
+            migrated = migrate_history_header()
+            log("INFO", "HISTORY", f"migrated {migrated} rows to the {len(HISTORY_HEADER)}-column header")
+        elif header != HISTORY_HEADER:
             log("WARN", "HISTORY", f"unexpected header in {HISTORY_FILE}, appending anyway")
     with open(HISTORY_FILE, "a", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
@@ -1599,7 +1642,7 @@ def atomic_write(path, content):
         mode = 0o644
     fd, tmp = tempfile.mkstemp(prefix=f".{os.path.basename(path)}.", suffix=".tmp", dir=directory)
     try:
-        with os.fdopen(fd, "w", encoding="utf-8") as f:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as f:
             f.write(content)
             f.flush()
             os.fsync(f.fileno())
