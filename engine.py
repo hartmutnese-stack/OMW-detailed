@@ -2,7 +2,17 @@
 # -*- coding: utf-8 -*-
 """
 OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO
-Version: 3.7.3 (stdlib only)
+Version: 3.8.0 (stdlib only)
+
+Changes in 3.8.0 (on top of 3.7.3):
+  - Short volume pillar: averages up to the last 3 valid FINRA Reg SHO trading days so
+    single-day OPEX/rebalance hedging spikes do not distort the weekend/Monday signal.
+    Stores the raw newest day as spy_short_volume_latest for diagnostics.
+  - Dollar liquidity pillar: asymmetric TGA flow scoring. Rising TGA (draining reserves)
+    scales cleanly above a routine noise deadzone; falling TGA (adding reserves) only flags
+    extreme churn softly so routine mid-month tax dates do not peg the gauge at 100.
+  - Separate equity_regime & tactical_posture.equity_dip_buying (excluding crypto_leverage)
+    so elevated crypto DVOL does not obscure pure equity/macro ETF conditions.
 
 Changes in 3.7.3 (on top of 3.7.2):
   - A missing markPx/prevDayPx from Hyperliquid only switches the BTC price shock off. Before, the
@@ -25,7 +35,7 @@ Changes in 3.7.0:
   - Equity panic trigger: market volatility score >= 65 (stay until < 58) pauses grid bots.
   - Crypto pillar keeps at least 85 % of the stronger of funding stress and DVOL stress.
 
-Note on history.csv: the composite column is not comparable before and after 3.7.0.
+Note on history.csv: the composite column is not comparable before and after 3.7.0 / 3.8.0.
 
 Optional environment variables:
   OMW_CONTACT                  Contact for the User-Agent sent to SEC EDGAR and Wikimedia.
@@ -79,7 +89,7 @@ def env_number(name, default, cast=float, minimum=None):
     return value
 
 
-VERSION = "3.7.3"
+VERSION = "3.8.0"
 SCHEMA_VERSION = 1
 BASE_URL = os.environ.get("OMW_BASE_URL", "https://omw.hartmut-nese.workers.dev").rstrip("/")
 REPO_URL = os.environ.get("OMW_REPO_URL", "https://github.com/hartmutnese-stack/OMW-detailed")
@@ -96,6 +106,10 @@ COMPLIANT_HEADERS = {"User-Agent": f"MarketWeatherObservatory/{VERSION} ({CONTAC
 
 FUNDING_BASELINE_APR = 10.95
 SWAP_NOISE_B = 1.0
+
+SHORT_VOLUME_SMOOTH_DAYS = 3
+TGA_DRAIN_DEADZONE_B = 15.0
+TGA_DRAIN_SLOPE = 0.85
 
 PRICE_SHOCK_ENABLED = os.environ.get("OMW_PRICE_SHOCK", "1").strip() != "0"
 SHOCK_FREE_DROP_PCT = 2.0
@@ -130,6 +144,15 @@ WEIGHTS = {
     "dollar_liquidity": 0.20,
     "credit_stress": 0.15,
     "odds_and_ends": 0.10,
+}
+
+# Normalized weights across non-crypto pillars for pure equity/macro ETF observation
+EQUITY_WEIGHTS = {
+    "market_volatility": 0.25,
+    "short_volume": 0.1875,
+    "dollar_liquidity": 0.25,
+    "credit_stress": 0.1875,
+    "odds_and_ends": 0.125,
 }
 
 LEGACY_KEYS = {
@@ -432,36 +455,59 @@ def finra_spy_ratio(date_str):
 def get_short_volume(feed_health):
     today = utc_now()
     consecutive_errors = 0
-    for i in range(8):
+    samples = []  # (age_days, date_str, ratio)
+
+    # Check up to 12 calendar days back so holiday weekends still yield 3 trading days
+    for i in range(12):
         day = today - timedelta(days=i)
         date_str = day.strftime("%Y%m%d")
         ratio, state = finra_spy_ratio(date_str)
         if state == "ERROR":
             consecutive_errors += 1
-            if consecutive_errors >= 2:
+            if consecutive_errors >= 3:
                 break
             continue
         consecutive_errors = 0
         if ratio is not None:
-            if i > MAX_AGE_DAYS["finra"]:
-                feed_health["finra"] = health("STALE", None, f"newest file is {i} days old")
-            else:
-                feed_health["finra"] = health("OK")
-            return {
-                "score": short_volume_score(ratio),
-                "spy_short_volume_ratio": ratio,
-                "report_date": date_str,
-                "fallback": False,
-            }
-    error = "NETWORK_ERROR" if consecutive_errors >= 2 else "NO_RECENT_FILE"
+            samples.append((i, date_str, ratio))
+            if len(samples) >= SHORT_VOLUME_SMOOTH_DAYS:
+                break
+
+    if samples:
+        newest_age, latest_date, latest_ratio = samples[0]
+        avg_ratio = round(sum(r for _, _, r in samples) / len(samples), 1)
+        if newest_age > MAX_AGE_DAYS["finra"]:
+            feed_health["finra"] = health("STALE", None, f"newest file is {newest_age} days old")
+        else:
+            feed_health["finra"] = health("OK")
+        return {
+            "score": short_volume_score(avg_ratio),
+            "spy_short_volume_ratio": avg_ratio,
+            "spy_short_volume_latest": latest_ratio,
+            "spy_short_volume_days": len(samples),
+            "report_date": latest_date,
+            "fallback": False,
+        }
+
+    error = "NETWORK_ERROR" if consecutive_errors >= 3 else "NO_RECENT_FILE"
     log("WARN", "FINRA", f"{error}: no usable Reg SHO file, using fallback ratio")
     feed_health["finra"] = health("FALLBACK", error)
     return {
         "score": short_volume_score(49.0),
         "spy_short_volume_ratio": 49.0,
+        "spy_short_volume_latest": 49.0,
+        "spy_short_volume_days": 0,
         "report_date": "Fallback",
         "fallback": True,
     }
+
+
+def tga_stress(tga_change):
+    """Penalize liquidity drains (rising TGA) above routine noise; treat falling TGA softly."""
+    if tga_change > 0:
+        return clamp(int(max(0.0, tga_change - TGA_DRAIN_DEADZONE_B) * TGA_DRAIN_SLOPE))
+    # Falling TGA adds bank reserves; only flag extreme operational churn softly
+    return clamp(int(max(0.0, abs(tga_change) - 40.0) * 0.35), 0, 30)
 
 
 def get_dollar_liquidity(feed_health):
@@ -504,7 +550,7 @@ def get_dollar_liquidity(feed_health):
         if latest_date is None or prev_date is None or latest_date != prev_date:
             tga_bal = latest / 1000.0
             tga_change = (latest - prev) / 1000.0
-            tga_score = clamp(int(abs(tga_change) * 1.5))
+            tga_score = tga_stress(tga_change)
             tga_fallback = False
             if latest_date is not None and prev_date is not None:
                 tga_flow_days = (latest_date - prev_date).days
@@ -949,11 +995,11 @@ def generate_tactical_posture(composite, p, quality, prev):
         posture["crypto_perps"] = {"status": "NOMINAL", "color": "#00ff66", "action": f"Moderate derivatives bias ({apr} APR)."}
 
     if svr < 52.0:
-        posture["dark_pool"] = {"status": "NOMINAL", "color": "#00ff66", "action": f"Normal short volume share on SPY ({svr}%)."}
+        posture["dark_pool"] = {"status": "NOMINAL", "color": "#00ff66", "action": f"Normal 3D short volume share on SPY ({svr}%)."}
     elif svr < 59.0:
-        posture["dark_pool"] = {"status": "ELEVATED", "color": "#ffcc00", "action": f"Elevated short volume share on SPY ({svr}%)."}
+        posture["dark_pool"] = {"status": "ELEVATED", "color": "#ffcc00", "action": f"Elevated 3D short volume share on SPY ({svr}%)."}
     else:
-        posture["dark_pool"] = {"status": "HIGH", "color": "#ff0033", "action": f"High short volume share on SPY ({svr}%)."}
+        posture["dark_pool"] = {"status": "HIGH", "color": "#ff0033", "action": f"High 3D short volume share on SPY ({svr}%)."}
 
     if swaps >= SWAP_NOISE_B:
         posture["collateral"] = {"status": "FRICTION DETECTED", "color": "#ff0033", "action": f"Central bank swap operations: ${swaps}B."}
@@ -968,11 +1014,72 @@ def generate_tactical_posture(composite, p, quality, prev):
 # ==============================================================================
 # MAIN ENGINE
 # ==============================================================================
+def regime_meta(score_raw):
+    if score_raw < 25:
+        return "☀️", "CLEAR SKIES", "#00ff66", "Systemic friction minimal. Normal market conditions across macro and crypto feeds."
+    if score_raw < 50:
+        return "⛅", "SCATTERED CLOUDS", "#ffcc00", "Operational noise within standard ranges. No immediate systemic fracture."
+    if score_raw < 75:
+        return "🌧️", "SQUALL / DOWNPOUR", "#ff6600", "Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing."
+    return "⛈️", "SEVERE GALE / SYSTEMIC SHOCK", "#ff0033", "High alert: widespread dislocation across multiple operational feeds."
+
+
 def storm_floor_inputs(pillars):
     return {
         "market_volatility": pillars["market_volatility"]["score"],
         "crypto_leverage": pillars["crypto_leverage"]["score"],
         "swap_stress": pillars["dollar_liquidity"]["swap_score"],
+    }
+
+
+def calculate_equity_regime(pillars, quality):
+    weighted = sum(pillars[k]["score"] * w for k, w in EQUITY_WEIGHTS.items())
+    mkt_score = pillars["market_volatility"]["score"]
+    swap_score = pillars["dollar_liquidity"]["swap_score"]
+    floor = max(mkt_score, swap_score) * STORM_FLOOR_FACTOR
+    floor_active = floor > weighted
+    driver = ("market_volatility" if mkt_score >= swap_score else "swap_stress") if floor_active else None
+    raw = round(max(weighted, floor), 2)
+    score = int(math.floor(raw + 1e-9))
+    symbol, status, color, _ = regime_meta(raw)
+
+    svr = pillars["short_volume"]["spy_short_volume_ratio"]
+    clean = quality["status"] == "HIGH" and not quality["degraded_feeds"]
+    if raw < 45 and svr < 55.0 and mkt_score < 60 and swap_score < 50 and clean:
+        dip_status = "FAVORABLE"
+        dip_color = "#00ff66"
+        dip_action = f"Equity & macro orderly (Equity {raw:.1f}, 3D short {svr}%)."
+    else:
+        reasons = []
+        if raw >= 45:
+            reasons.append(f"equity {raw:.1f} >= 45")
+        if svr >= 55.0:
+            reasons.append(f"3D short {svr}% >= 55%")
+        if mkt_score >= 60:
+            reasons.append(f"vol {mkt_score} >= 60")
+        if swap_score >= 50:
+            reasons.append(f"swaps {swap_score} >= 50")
+        if not clean:
+            reasons.append("data quality degraded")
+        dip_status = "DEFENSIVE"
+        dip_color = "#ff6600"
+        dip_action = f"Equity friction elevated ({', '.join(reasons)})."
+
+    return {
+        "score": score,
+        "score_raw": raw,
+        "weighted": round(weighted, 2),
+        "floor": round(floor, 2),
+        "floor_active": floor_active,
+        "driver": driver,
+        "symbol": symbol,
+        "status": status,
+        "color": color,
+        "dip_buying": {
+            "status": dip_status,
+            "color": dip_color,
+            "action": dip_action,
+        },
     }
 
 
@@ -1000,20 +1107,10 @@ def calculate_systemic_weather():
     fallback_flags = {k: v["fallback"] for k, v in pillars.items()}
     quality = data_quality(feed_health)
 
-    if composite < 25:
-        symbol, status, color = "☀️", "CLEAR SKIES", "#00ff66"
-        desc = "Systemic friction minimal. Normal market conditions across macro and crypto feeds."
-    elif composite < 50:
-        symbol, status, color = "⛅", "SCATTERED CLOUDS", "#ffcc00"
-        desc = "Operational noise within standard ranges. No immediate systemic fracture."
-    elif composite < 75:
-        symbol, status, color = "🌧️", "SQUALL / DOWNPOUR", "#ff6600"
-        desc = "Elevated friction: notable divergence in equity volatility, crypto leverage or liquidity plumbing."
-    else:
-        symbol, status, color = "⛈️", "SEVERE GALE / SYSTEMIC SHOCK", "#ff0033"
-        desc = "High alert: widespread dislocation across multiple operational feeds."
-
+    symbol, status, color, desc = regime_meta(composite)
+    equity_regime = calculate_equity_regime(pillars, quality)
     tactical, transition = generate_tactical_posture(composite, pillars, quality, prev)
+    tactical["equity_dip_buying"] = equity_regime["dip_buying"]
 
     for old_key, new_key in LEGACY_KEYS.items():
         pillars[old_key] = pillars[new_key]
@@ -1038,6 +1135,7 @@ def calculate_systemic_weather():
         "status": status,
         "desc": desc,
         "color": color,
+        "equity_regime": equity_regime,
         "data_quality": quality,
         "fallback_flags": fallback_flags,
         "feed_health": feed_health,
@@ -1047,7 +1145,9 @@ def calculate_systemic_weather():
     }
     log("INFO", "ENGINE",
         f"Composite={composite:.2f} (weighted {weighted:.2f}, floor {storm_floor:.2f}"
-        f"{' ACTIVE:' + storm_driver if floor_active else ''}) Quality={quality['score']} "
+        f"{' ACTIVE:' + storm_driver if floor_active else ''}) "
+        f"Equity={equity_regime['score_raw']:.2f} ({equity_regime['dip_buying']['status']}) "
+        f"Quality={quality['score']} "
         f"Degraded={','.join(quality['degraded_feeds']) or 'none'} "
         f"Grid={tactical['grid_bots']['status']}")
     return result
@@ -1074,16 +1174,19 @@ def pillar_rows(p, feed_health):
     funding_str = f"{cl['btc_funding_apr']:+.1f}%"
     change = cl.get("btc_24h_change_pct")
     change_str = f" | BTC 24h: {change:+.1f}%" if change is not None else ""
+    latest_svr = sv.get("spy_short_volume_latest")
+    latest_str = f" | latest: {latest_svr}%" if latest_svr is not None and latest_svr != sv["spy_short_volume_ratio"] else ""
+    tga_flow_str = f" ({dl['tga_5d_flow']:+.1f}B)" if not dl.get("tga_fallback") else ""
     border = f"{oe['border_wait_m']}m" if oe["border_wait_m"] is not None else ("unknown" if oe.get("border_state") == "UNKNOWN" else "closed / no data")
     rows = [
         ("market_volatility", "Market Volatility", "S&P 500 VIX + Treasury MOVE Index",
          f"VIX: {mv['vix']} | MOVE: {mv['move_index']}"),
         ("crypto_leverage", "Crypto Leverage", "Hyperliquid BTC funding and 24h price + Deribit DVOL",
          f"Funding: {funding_str} APR | DVOL: {cl['dvol_index']}%{change_str}"),
-        ("short_volume", "Short Volume", "FINRA Reg SHO daily file (SPY)",
-         f"Short ratio: {sv['spy_short_volume_ratio']}% ({sv['report_date']})"),
+        ("short_volume", "Short Volume", "FINRA Reg SHO 3-day avg (SPY)",
+         f"3D avg: {sv['spy_short_volume_ratio']}%{latest_str} ({sv['report_date']})"),
         ("dollar_liquidity", "Dollar Liquidity", "U.S. TGA cash + NY Fed swap lines",
-         f"TGA: ${dl['tga_billions']}B | Swaps: ${dl['swaps_billions']}B"),
+         f"TGA: ${dl['tga_billions']}B{tga_flow_str} | Swaps: ${dl['swaps_billions']}B"),
         ("credit_stress", "Credit Stress", "SEC 8-K filings mentioning Item 2.04 (14 days)",
          f"Filings: {cs['sec_8k_filings']}"),
         ("odds_and_ends", "Odds and Ends", "Wikipedia crisis traffic (6%) + CBP Laredo truck waits (4%)",
@@ -1259,7 +1362,7 @@ def render_history_section(points, current_color):
         {svg}
         <div class="table-container" style="margin-top:1rem;">
             <table class="table" style="min-width:520px;font-size:0.8rem;">
-                <thead><tr><th>Timestamp</th><th>Score</th><th>VIX</th><th>BTC Funding</th><th>DVOL</th><th>SPY Short</th></tr></thead>
+                <thead><tr><th>Timestamp</th><th>Score</th><th>VIX</th><th>BTC Funding</th><th>DVOL</th><th>SPY Short (3D)</th></tr></thead>
                 <tbody>{snap_rows}</tbody>
             </table>
         </div>
@@ -1269,6 +1372,7 @@ def render_history_section(points, current_color):
 def render_text(data, rows):
     t = data["tactical_posture"]
     q = data["data_quality"]
+    eq = data.get("equity_regime")
     lines = [
         "", "=" * 70,
         f" OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v{data['version']}",
@@ -1278,6 +1382,11 @@ def render_text(data, rows):
         " NOTICE: Purely heuristic. Not an investment signal, solicitation, or advice.", "",
         f" OVERALL STATUS : {data['status']} [Score: {data['composite_score']}/100]",
     ]
+    if eq:
+        lines.append(
+            f" EQUITY REGIME  : {eq['status']} [Score: {eq['score']}/100 | "
+            f"Equity Dip: {eq['dip_buying']['status']}]"
+        )
     if data.get("storm_floor_active"):
         lines.append(f" STORM FLOOR    : active, set by {data['storm_driver']} "
                      f"(weighted {data['composite_weighted']}, floor {data['storm_floor']})")
@@ -1286,9 +1395,10 @@ def render_text(data, rows):
         lines.append(f" DEGRADED FEEDS : {', '.join(q['degraded_feeds'])}")
     lines += [f" CURRENT REGIME : {data['desc']}", "", " --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---"]
     for label, key in (("GRID BOTS", "grid_bots"), ("DIP BUYING", "dip_buying"),
-                       ("CRYPTO PERPS", "crypto_perps"), ("SHORT VOLUME", "dark_pool"),
-                       ("COLLATERAL", "collateral")):
-        lines.append(f" [*] {label:<13}: {t[key]['status']} -> {t[key]['action']}")
+                       ("EQUITY DIP", "equity_dip_buying"), ("CRYPTO PERPS", "crypto_perps"),
+                       ("SHORT VOLUME", "dark_pool"), ("COLLATERAL", "collateral")):
+        if key in t:
+            lines.append(f" [*] {label:<13}: {t[key]['status']} -> {t[key]['action']}")
     lines += ["", " --- 6 PILLARS ---"]
     for i, (key, title, feed, values, score, fb) in enumerate(rows, 1):
         tag = f" [{fb}]" if fb else ""
@@ -1319,6 +1429,7 @@ HTML_CSS = """
         .status-title { font-size:1.5rem; color:__COLOR__; margin:0 0 0.5rem 0; font-weight:bold; }
         .status-desc { color:#9ca3af; font-size:0.95rem; max-width:650px; margin:auto; }
         .storm-note { margin-top:0.8rem; font-size:0.8rem; color:#f59e0b; }
+        .equity-note { margin-top:0.55rem; font-size:0.85rem; color:#cbd5e0; }
         .quality { margin-top:0.8rem; font-size:0.85rem; font-weight:bold; }
         .q-high { color:#00ff66; } .q-medium { color:#ffcc00; } .q-low { color:#ff6600; }
         .posture-card { border:1px solid #2d3748; background:#0d1117; padding:1.25rem; margin-bottom:2rem; border-radius:4px; }
@@ -1380,6 +1491,7 @@ def render_html(data, rows):
     esc = html_lib.escape
     t = data["tactical_posture"]
     q = data["data_quality"]
+    eq = data.get("equity_regime")
     score, symbol, status = data["composite_score"], data["symbol"], esc(data["status"])
     timestamp, desc = data["timestamp"], esc(data["desc"])
     css = HTML_CSS.replace("__COLOR__", data["color"])
@@ -1389,6 +1501,14 @@ def render_html(data, rows):
     if data.get("storm_floor_active"):
         storm_note = (f'<div class="storm-note">Storm floor active: {esc(str(data["storm_driver"]))} sets the score '
                       f'(weighted average {data["composite_weighted"]}, floor {data["storm_floor"]})</div>')
+    equity_note = ""
+    if eq:
+        equity_note = (
+            f'<div class="equity-note">Equity / ETF View: '
+            f'<strong style="color:{eq["color"]};">{eq["symbol"]} {esc(eq["status"])} ({eq["score"]}/100)</strong>'
+            f' &middot; Equity Dip: '
+            f'<strong style="color:{eq["dip_buying"]["color"]};">{esc(eq["dip_buying"]["status"])}</strong></div>'
+        )
     hist_html = render_history_section(load_history_points(data), data["color"])
 
     posture_html = "".join(
@@ -1399,8 +1519,9 @@ def render_html(data, rows):
             <span class="posture-action">{esc(t[key]['action'])}</span>
         </div>"""
         for label, key in (("GRID BOTS", "grid_bots"), ("DIP BUYING", "dip_buying"),
-                           ("CRYPTO PERPS", "crypto_perps"), ("SHORT VOLUME", "dark_pool"),
-                           ("COLLATERAL", "collateral"))
+                           ("EQUITY DIP", "equity_dip_buying"), ("CRYPTO PERPS", "crypto_perps"),
+                           ("SHORT VOLUME", "dark_pool"), ("COLLATERAL", "collateral"))
+        if key in t
     )
     rows_html = "".join(
         f"""
@@ -1440,7 +1561,7 @@ def render_html(data, rows):
     <div class="status-box">
         <span class="status-symbol">{symbol}</span>
         <div class="status-title">{status} (SCORE: {score}/100)</div>
-        <div class="status-desc">{desc}</div>{storm_note}
+        <div class="status-desc">{desc}</div>{storm_note}{equity_note}
         <div class="quality {quality_class}">DATA QUALITY: {q['status']} ({q['score']}/100){degraded}</div>
     </div>
 
@@ -1533,8 +1654,8 @@ if __name__ == "__main__":
         weather = calculate_systemic_weather()
         export_files(weather)
         log("INFO", "ENGINE",
-            f"Complete: {weather['composite_score']}/100 -> {weather['status']} / "
-            f"{weather['tactical_posture']['grid_bots']['status']}")
+            f"Complete: {weather['composite_score']}/100 (Equity {weather['equity_regime']['score']}/100) -> "
+            f"{weather['status']} / {weather['tactical_posture']['grid_bots']['status']}")
     except Exception as exc:
         log("ERROR", "ENGINE", f"Run failed, previous outputs stay in place: {type(exc).__name__}: {exc}")
         raise
