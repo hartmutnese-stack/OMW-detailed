@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-22 12:01 UTC",
-  "generated_at": "2026-12-22T12:01:05Z",
-  "valid_until": "2026-12-22T14:31:05Z",
+  "timestamp": "2026-12-22 12:15 UTC",
+  "generated_at": "2026-12-22T12:15:47Z",
+  "valid_until": "2026-12-22T14:45:47Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.04,
+  "run_duration_seconds": 3.74,
   "symbol": "⛅",
-  "composite_score": 35,
-  "composite_raw": 35.85,
-  "composite_weighted": 35.85,
+  "composite_score": 36,
+  "composite_raw": 36.05,
+  "composite_weighted": 36.05,
   "storm_floor": 11.0,
   "storm_floor_active": false,
   "storm_driver": null,
-  "display_score": 35,
+  "display_score": 36,
   "status": "SCATTERED CLOUDS",
   "desc": "Operational noise within standard ranges. No immediate systemic fracture.",
   "color": "#ffcc00",
   "equity_regime": {
     "score": 32,
-    "score_raw": 32.06,
-    "weighted": 32.06,
+    "score_raw": 32.31,
+    "weighted": 32.31,
     "floor": 0,
     "floor_active": false,
     "driver": null,
@@ -30,7 +30,7 @@
     "dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 32.1, 3D short 51.4%)."
+      "action": "Equity & macro orderly (Equity 32.3, 3D short 51.4%)."
     }
   },
   "data_quality": {
@@ -95,7 +95,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 35.9 >= 35, crypto 51 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 36.0 >= 35, crypto 51 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -107,7 +107,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Neutral baseline funding (+11.0% APR)."
+      "action": "Neutral baseline funding (+8.7% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -122,13 +122,13 @@
     "equity_dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 32.1, 3D short 51.4%)."
+      "action": "Equity & macro orderly (Equity 32.3, 3D short 51.4%)."
     }
   },
   "pillars": {
     "market_volatility": {
-      "score": 22,
-      "vix": 17.73,
+      "score": 23,
+      "vix": 17.76,
       "move_index": 86.93,
       "fallback": false,
       "vix_fallback": false,
@@ -136,12 +136,12 @@
     },
     "crypto_leverage": {
       "score": 51,
-      "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2116.3,
-      "btc_24h_change_pct": 0.34,
-      "dvol_index": 65.5,
-      "funding_stress": 8,
-      "dvol_stress": 61,
+      "btc_funding_apr": 8.7,
+      "btc_oi_mil": 2088.3,
+      "btc_24h_change_pct": 0.78,
+      "dvol_index": 64.9,
+      "funding_stress": 10,
+      "dvol_stress": 60,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
@@ -184,8 +184,8 @@
       "cbp_fallback": false
     },
     "market_implied": {
-      "score": 22,
-      "vix": 17.73,
+      "score": 23,
+      "vix": 17.76,
       "move_index": 86.93,
       "fallback": false,
       "vix_fallback": false,
@@ -193,12 +193,12 @@
     },
     "crypto_247": {
       "score": 51,
-      "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2116.3,
-      "btc_24h_change_pct": 0.34,
-      "dvol_index": 65.5,
-      "funding_stress": 8,
-      "dvol_stress": 61,
+      "btc_funding_apr": 8.7,
+      "btc_oi_mil": 2088.3,
+      "btc_24h_change_pct": 0.78,
+      "dvol_index": 64.9,
+      "funding_stress": 10,
+      "dvol_stress": 60,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
