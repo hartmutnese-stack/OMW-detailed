@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-22 18:01 UTC",
-  "generated_at": "2026-12-22T18:01:06Z",
-  "valid_until": "2026-12-22T20:31:06Z",
+  "timestamp": "2026-12-22 18:15 UTC",
+  "generated_at": "2026-12-22T18:15:48Z",
+  "valid_until": "2026-12-22T20:45:48Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.33,
+  "run_duration_seconds": 5.26,
   "symbol": "⛅",
   "composite_score": 35,
-  "composite_raw": 35.25,
-  "composite_weighted": 35.25,
-  "storm_floor": 8.0,
+  "composite_raw": 35.85,
+  "composite_weighted": 35.85,
+  "storm_floor": 9.0,
   "storm_floor_active": false,
   "storm_driver": null,
   "display_score": 35,
@@ -19,8 +19,8 @@
   "color": "#ffcc00",
   "equity_regime": {
     "score": 32,
-    "score_raw": 32.06,
-    "weighted": 32.06,
+    "score_raw": 32.56,
+    "weighted": 32.56,
     "floor": 0,
     "floor_active": false,
     "driver": null,
@@ -30,7 +30,7 @@
     "dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 32.1, 3D short 51.4%)."
+      "action": "Equity & macro orderly (Equity 32.6, 3D short 51.4%)."
     }
   },
   "data_quality": {
@@ -94,7 +94,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 35.2 >= 35, crypto 48 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 35.9 >= 35, crypto 49 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -106,7 +106,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (-0.2% APR)."
+      "action": "Moderate derivatives bias (-0.9% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -121,26 +121,26 @@
     "equity_dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 32.1, 3D short 51.4%)."
+      "action": "Equity & macro orderly (Equity 32.6, 3D short 51.4%)."
     }
   },
   "pillars": {
     "market_volatility": {
       "score": 22,
-      "vix": 17.67,
-      "move_index": 86.86,
+      "vix": 17.6,
+      "move_index": 86.89,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 48,
-      "btc_funding_apr": -0.2,
-      "btc_oi_mil": 2119.7,
-      "btc_24h_change_pct": 0.43,
-      "dvol_index": 63.8,
-      "funding_stress": 21,
-      "dvol_stress": 57,
+      "score": 49,
+      "btc_funding_apr": -0.9,
+      "btc_oi_mil": 2116.7,
+      "btc_24h_change_pct": 0.47,
+      "dvol_index": 64.1,
+      "funding_stress": 22,
+      "dvol_stress": 58,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
@@ -173,10 +173,10 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 9,
+      "score": 13,
       "wiki_z": 0.65,
       "wiki_articles_ok": 4,
-      "border_wait_m": 15,
+      "border_wait_m": 25,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
@@ -184,20 +184,20 @@
     },
     "market_implied": {
       "score": 22,
-      "vix": 17.67,
-      "move_index": 86.86,
+      "vix": 17.6,
+      "move_index": 86.89,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 48,
-      "btc_funding_apr": -0.2,
-      "btc_oi_mil": 2119.7,
-      "btc_24h_change_pct": 0.43,
-      "dvol_index": 63.8,
-      "funding_stress": 21,
-      "dvol_stress": 57,
+      "score": 49,
+      "btc_funding_apr": -0.9,
+      "btc_oi_mil": 2116.7,
+      "btc_24h_change_pct": 0.47,
+      "dvol_index": 64.1,
+      "funding_stress": 22,
+      "dvol_stress": 58,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
@@ -230,10 +230,10 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 9,
+      "score": 13,
       "wiki_z": 0.65,
       "wiki_articles_ok": 4,
-      "border_wait_m": 15,
+      "border_wait_m": 25,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
