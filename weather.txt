@@ -1,7 +1,7 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.8.1
- 2026-12-22 16:15 UTC // COMPLETE // VALID UNTIL 2026-12-22T18:45:47Z
+ 2026-12-22 16:31 UTC // COMPLETE // VALID UNTIL 2026-12-22T19:01:00Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
@@ -13,16 +13,16 @@
  CURRENT REGIME : Operational noise within standard ranges. No immediate systemic fracture.
 
  --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---
- [*] GRID BOTS    : CAUTION -> Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 35.5 >= 35, crypto 49 >= 40).
+ [*] GRID BOTS    : CAUTION -> Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 35.2 >= 35, crypto 48 >= 40).
  [*] DIP BUYING   : FAVORABLE -> Orderly pullbacks. Liquidity supports absorption.
  [*] EQUITY DIP   : FAVORABLE -> Equity & macro orderly (Equity 32.1, 3D short 51.4%).
- [*] CRYPTO PERPS : NOMINAL -> Moderate derivatives bias (+6.8% APR).
+ [*] CRYPTO PERPS : NOMINAL -> Moderate derivatives bias (+4.6% APR).
  [*] SHORT VOLUME : NOMINAL -> Normal 3D short volume share on SPY (51.4%).
  [*] COLLATERAL   : STABLE -> No meaningful central bank swap operations.
 
  --- 6 PILLARS ---
- [1] Market Volatility : Score 22/100 (VIX: 17.6 | MOVE: 86.89)
- [2] Crypto Leverage   : Score 49/100 (Funding: +6.8% APR | DVOL: 64.2% | BTC 24h: +0.2%)
+ [1] Market Volatility : Score 22/100 (VIX: 17.65 | MOVE: 86.86)
+ [2] Crypto Leverage   : Score 48/100 (Funding: +4.6% APR | DVOL: 63.7% | BTC 24h: +0.3%)
  [3] Short Volume      : Score 25/100 (3D avg: 51.4% | latest: 38.7% (20261221))
  [4] Dollar Liquidity  : Score 23/100 (TGA: $901.7B (+54.0B) | Swaps: $0.0B)
  [5] Credit Stress     : Score 80/100 (Filings: 25)
