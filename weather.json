@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-22 08:30 UTC",
-  "generated_at": "2026-12-22T08:30:59Z",
-  "valid_until": "2026-12-22T11:00:59Z",
+  "timestamp": "2026-12-22 08:45 UTC",
+  "generated_at": "2026-12-22T08:45:42Z",
+  "valid_until": "2026-12-22T11:15:42Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.26,
+  "run_duration_seconds": 3.06,
   "symbol": "⛅",
   "composite_score": 35,
   "composite_raw": 35.1,
@@ -107,7 +107,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+0.2% APR)."
+      "action": "Neutral baseline funding (+9.6% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -128,7 +128,7 @@
   "pillars": {
     "market_volatility": {
       "score": 22,
-      "vix": 17.48,
+      "vix": 17.57,
       "move_index": 86.93,
       "fallback": false,
       "vix_fallback": false,
@@ -136,11 +136,11 @@
     },
     "crypto_leverage": {
       "score": 51,
-      "btc_funding_apr": 0.2,
-      "btc_oi_mil": 2125.7,
-      "btc_24h_change_pct": -0.53,
-      "dvol_index": 65.0,
-      "funding_stress": 20,
+      "btc_funding_apr": 9.6,
+      "btc_oi_mil": 2137.4,
+      "btc_24h_change_pct": -0.41,
+      "dvol_index": 64.9,
+      "funding_stress": 9,
       "dvol_stress": 60,
       "price_shock_stress": 0,
       "fallback": false,
@@ -185,7 +185,7 @@
     },
     "market_implied": {
       "score": 22,
-      "vix": 17.48,
+      "vix": 17.57,
       "move_index": 86.93,
       "fallback": false,
       "vix_fallback": false,
@@ -193,11 +193,11 @@
     },
     "crypto_247": {
       "score": 51,
-      "btc_funding_apr": 0.2,
-      "btc_oi_mil": 2125.7,
-      "btc_24h_change_pct": -0.53,
-      "dvol_index": 65.0,
-      "funding_stress": 20,
+      "btc_funding_apr": 9.6,
+      "btc_oi_mil": 2137.4,
+      "btc_24h_change_pct": -0.41,
+      "dvol_index": 64.9,
+      "funding_stress": 9,
       "dvol_stress": 60,
       "price_shock_stress": 0,
       "fallback": false,
