@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-22 22:01 UTC",
-  "generated_at": "2026-12-22T22:01:07Z",
-  "valid_until": "2026-12-23T00:31:07Z",
-  "run_status": "DEGRADED",
-  "run_duration_seconds": 6.0,
+  "timestamp": "2026-12-22 22:15 UTC",
+  "generated_at": "2026-12-22T22:15:50Z",
+  "valid_until": "2026-12-23T00:45:50Z",
+  "run_status": "COMPLETE",
+  "run_duration_seconds": 4.97,
   "symbol": "⛅",
   "composite_score": 31,
-  "composite_raw": 31.45,
-  "composite_weighted": 31.45,
+  "composite_raw": 31.65,
+  "composite_weighted": 31.65,
   "storm_floor": 12.0,
   "storm_floor_active": false,
   "storm_driver": null,
@@ -19,8 +19,8 @@
   "color": "#ffcc00",
   "equity_regime": {
     "score": 26,
-    "score_raw": 26.31,
-    "weighted": 26.31,
+    "score_raw": 26.56,
+    "weighted": 26.56,
     "floor": 0,
     "floor_active": false,
     "driver": null,
@@ -28,19 +28,17 @@
     "status": "SCATTERED CLOUDS",
     "color": "#ffcc00",
     "dip_buying": {
-      "status": "DEFENSIVE",
-      "color": "#ff6600",
-      "action": "Equity friction elevated (data quality degraded)."
+      "status": "FAVORABLE",
+      "color": "#00ff66",
+      "action": "Equity & macro orderly (Equity 26.6, 3D short 51.4%)."
     }
   },
   "data_quality": {
     "status": "HIGH",
-    "score": 95,
-    "fallback_count": 1,
+    "score": 100,
+    "fallback_count": 0,
     "stale_count": 0,
-    "degraded_feeds": [
-      "cbp"
-    ]
+    "degraded_feeds": []
   },
   "fallback_flags": {
     "market_volatility": false,
@@ -48,7 +46,7 @@
     "short_volume": false,
     "dollar_liquidity": false,
     "credit_stress": false,
-    "odds_and_ends": true
+    "odds_and_ends": false
   },
   "feed_health": {
     "yahoo": {
@@ -77,8 +75,7 @@
       "detail": "4/6 articles usable"
     },
     "cbp": {
-      "status": "FALLBACK",
-      "error_type": "HTTP_5XX"
+      "status": "OK"
     }
   },
   "transition": {
@@ -91,13 +88,13 @@
     "recovery_target": null,
     "status_changed": false,
     "market_status": "CAUTION",
-    "clean_runs": 0
+    "clean_runs": 1
   },
   "tactical_posture": {
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%). Upstream data quality is degraded.",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 52 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -122,9 +119,9 @@
       "action": "No meaningful central bank swap operations."
     },
     "equity_dip_buying": {
-      "status": "DEFENSIVE",
-      "color": "#ff6600",
-      "action": "Equity friction elevated (data quality degraded)."
+      "status": "FAVORABLE",
+      "color": "#00ff66",
+      "action": "Equity & macro orderly (Equity 26.6, 3D short 51.4%)."
     }
   },
   "pillars": {
@@ -139,9 +136,9 @@
     "crypto_leverage": {
       "score": 52,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2383.1,
-      "btc_24h_change_pct": 6.88,
-      "dvol_index": 65.6,
+      "btc_oi_mil": 2411.5,
+      "btc_24h_change_pct": 8.03,
+      "dvol_index": 65.9,
       "funding_stress": 8,
       "dvol_stress": 62,
       "price_shock_stress": 0,
@@ -176,14 +173,14 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 9,
+      "score": 11,
       "wiki_z": 0.65,
       "wiki_articles_ok": 4,
-      "border_wait_m": null,
-      "border_state": "UNKNOWN",
-      "fallback": true,
+      "border_wait_m": 20,
+      "border_state": "OBSERVED",
+      "fallback": false,
       "wiki_fallback": false,
-      "cbp_fallback": true
+      "cbp_fallback": false
     },
     "market_implied": {
       "score": 22,
@@ -196,9 +193,9 @@
     "crypto_247": {
       "score": 52,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2383.1,
-      "btc_24h_change_pct": 6.88,
-      "dvol_index": 65.6,
+      "btc_oi_mil": 2411.5,
+      "btc_24h_change_pct": 8.03,
+      "dvol_index": 65.9,
       "funding_stress": 8,
       "dvol_stress": 62,
       "price_shock_stress": 0,
@@ -233,14 +230,14 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 9,
+      "score": 11,
       "wiki_z": 0.65,
       "wiki_articles_ok": 4,
-      "border_wait_m": null,
-      "border_state": "UNKNOWN",
-      "fallback": true,
+      "border_wait_m": 20,
+      "border_state": "OBSERVED",
+      "fallback": false,
       "wiki_fallback": false,
-      "cbp_fallback": true
+      "cbp_fallback": false
     }
   }
 }
