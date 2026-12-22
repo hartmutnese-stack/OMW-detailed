@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-22 22:15 UTC",
-  "generated_at": "2026-12-22T22:15:50Z",
-  "valid_until": "2026-12-23T00:45:50Z",
+  "timestamp": "2026-12-22 22:31 UTC",
+  "generated_at": "2026-12-22T22:31:03Z",
+  "valid_until": "2026-12-23T01:01:03Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.97,
+  "run_duration_seconds": 3.86,
   "symbol": "⛅",
-  "composite_score": 31,
-  "composite_raw": 31.65,
-  "composite_weighted": 31.65,
-  "storm_floor": 12.0,
+  "composite_score": 29,
+  "composite_raw": 29.6,
+  "composite_weighted": 29.6,
+  "storm_floor": 16.0,
   "storm_floor_active": false,
   "storm_driver": null,
-  "display_score": 31,
+  "display_score": 29,
   "status": "SCATTERED CLOUDS",
   "desc": "Operational noise within standard ranges. No immediate systemic fracture.",
   "color": "#ffcc00",
   "equity_regime": {
-    "score": 26,
-    "score_raw": 26.56,
-    "weighted": 26.56,
+    "score": 23,
+    "score_raw": 23.0,
+    "weighted": 23.0,
     "floor": 0,
     "floor_active": false,
     "driver": null,
-    "symbol": "⛅",
-    "status": "SCATTERED CLOUDS",
-    "color": "#ffcc00",
+    "symbol": "☀️",
+    "status": "CLEAR SKIES",
+    "color": "#00ff66",
     "dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 26.6, 3D short 51.4%)."
+      "action": "Equity & macro orderly (Equity 23.0, 3D short 47.8%)."
     }
   },
   "data_quality": {
@@ -88,13 +88,13 @@
     "recovery_target": null,
     "status_changed": false,
     "market_status": "CAUTION",
-    "clean_runs": 1
+    "clean_runs": 2
   },
   "tactical_posture": {
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 52 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 56 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -111,7 +111,7 @@
     "dark_pool": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Normal 3D short volume share on SPY (51.4%)."
+      "action": "Normal 3D short volume share on SPY (47.8%)."
     },
     "collateral": {
       "status": "STABLE",
@@ -121,7 +121,7 @@
     "equity_dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 26.6, 3D short 51.4%)."
+      "action": "Equity & macro orderly (Equity 23.0, 3D short 47.8%)."
     }
   },
   "pillars": {
@@ -134,24 +134,24 @@
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 52,
+      "score": 56,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2411.5,
-      "btc_24h_change_pct": 8.03,
-      "dvol_index": 65.9,
+      "btc_oi_mil": 2336.7,
+      "btc_24h_change_pct": 8.34,
+      "dvol_index": 67.2,
       "funding_stress": 8,
-      "dvol_stress": 62,
+      "dvol_stress": 66,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "short_volume": {
-      "score": 25,
-      "spy_short_volume_ratio": 51.4,
-      "spy_short_volume_latest": 38.7,
+      "score": 6,
+      "spy_short_volume_ratio": 47.8,
+      "spy_short_volume_latest": 42.4,
       "spy_short_volume_days": 3,
-      "report_date": "20261221",
+      "report_date": "20261222",
       "fallback": false
     },
     "dollar_liquidity": {
@@ -191,24 +191,24 @@
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 52,
+      "score": 56,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2411.5,
-      "btc_24h_change_pct": 8.03,
-      "dvol_index": 65.9,
+      "btc_oi_mil": 2336.7,
+      "btc_24h_change_pct": 8.34,
+      "dvol_index": 67.2,
       "funding_stress": 8,
-      "dvol_stress": 62,
+      "dvol_stress": 66,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "dark_pool_finra": {
-      "score": 25,
-      "spy_short_volume_ratio": 51.4,
-      "spy_short_volume_latest": 38.7,
+      "score": 6,
+      "spy_short_volume_ratio": 47.8,
+      "spy_short_volume_latest": 42.4,
       "spy_short_volume_days": 3,
-      "report_date": "20261221",
+      "report_date": "20261222",
       "fallback": false
     },
     "liquidity_plumbing": {
