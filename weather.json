@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-23 20:31 UTC",
-  "generated_at": "2026-12-23T20:31:01Z",
-  "valid_until": "2026-12-23T23:01:01Z",
+  "timestamp": "2026-12-23 20:45 UTC",
+  "generated_at": "2026-12-23T20:45:48Z",
+  "valid_until": "2026-12-23T23:15:48Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.62,
+  "run_duration_seconds": 4.45,
   "symbol": "⛅",
-  "composite_score": 28,
-  "composite_raw": 28.6,
-  "composite_weighted": 28.6,
-  "storm_floor": 7.0,
+  "composite_score": 27,
+  "composite_raw": 27.6,
+  "composite_weighted": 27.6,
+  "storm_floor": 8.0,
   "storm_floor_active": false,
   "storm_driver": null,
-  "display_score": 28,
+  "display_score": 27,
   "status": "SCATTERED CLOUDS",
   "desc": "Operational noise within standard ranges. No immediate systemic fracture.",
   "color": "#ffcc00",
   "equity_regime": {
-    "score": 24,
-    "score_raw": 24.0,
-    "weighted": 24.0,
+    "score": 22,
+    "score_raw": 22.5,
+    "weighted": 22.5,
     "floor": 0,
     "floor_active": false,
     "driver": null,
@@ -30,7 +30,7 @@
     "dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 24.0, 3D short 47.8%)."
+      "action": "Equity & macro orderly (Equity 22.5, 3D short 47.8%)."
     }
   },
   "data_quality": {
@@ -94,7 +94,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 47 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 48 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -121,26 +121,26 @@
     "equity_dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 24.0, 3D short 47.8%)."
+      "action": "Equity & macro orderly (Equity 22.5, 3D short 47.8%)."
     }
   },
   "pillars": {
     "market_volatility": {
       "score": 17,
-      "vix": 15.82,
-      "move_index": 85.04,
+      "vix": 15.88,
+      "move_index": 85.05,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 47,
+      "score": 48,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2339.1,
-      "btc_24h_change_pct": 1.33,
-      "dvol_index": 63.5,
+      "btc_oi_mil": 2345.6,
+      "btc_24h_change_pct": 1.18,
+      "dvol_index": 63.8,
       "funding_stress": 8,
-      "dvol_stress": 56,
+      "dvol_stress": 57,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
@@ -166,17 +166,17 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 84,
-      "sec_8k_filings": 26,
+      "score": 80,
+      "sec_8k_filings": 25,
       "sec_8k_item_204": 8,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 23,
+      "score": 17,
       "wiki_z": 0.83,
       "wiki_articles_ok": 4,
-      "border_wait_m": 45,
+      "border_wait_m": 30,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
@@ -184,20 +184,20 @@
     },
     "market_implied": {
       "score": 17,
-      "vix": 15.82,
-      "move_index": 85.04,
+      "vix": 15.88,
+      "move_index": 85.05,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 47,
+      "score": 48,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2339.1,
-      "btc_24h_change_pct": 1.33,
-      "dvol_index": 63.5,
+      "btc_oi_mil": 2345.6,
+      "btc_24h_change_pct": 1.18,
+      "dvol_index": 63.8,
       "funding_stress": 8,
-      "dvol_stress": 56,
+      "dvol_stress": 57,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
@@ -223,17 +223,17 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 84,
-      "sec_8k_filings": 26,
+      "score": 80,
+      "sec_8k_filings": 25,
       "sec_8k_item_204": 8,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 23,
+      "score": 17,
       "wiki_z": 0.83,
       "wiki_articles_ok": 4,
-      "border_wait_m": 45,
+      "border_wait_m": 30,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
