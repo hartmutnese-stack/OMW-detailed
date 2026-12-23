@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-23 22:15 UTC",
-  "generated_at": "2026-12-23T22:15:50Z",
-  "valid_until": "2026-12-24T00:45:50Z",
+  "timestamp": "2026-12-23 22:31 UTC",
+  "generated_at": "2026-12-23T22:31:02Z",
+  "valid_until": "2026-12-24T01:01:02Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.91,
+  "run_duration_seconds": 4.31,
   "symbol": "⛅",
   "composite_score": 27,
-  "composite_raw": 27.5,
-  "composite_weighted": 27.5,
+  "composite_raw": 27.2,
+  "composite_weighted": 27.2,
   "storm_floor": 8.0,
   "storm_floor_active": false,
   "storm_driver": null,
@@ -19,8 +19,8 @@
   "color": "#ffcc00",
   "equity_regime": {
     "score": 22,
-    "score_raw": 22.38,
-    "weighted": 22.38,
+    "score_raw": 22.0,
+    "weighted": 22.0,
     "floor": 0,
     "floor_active": false,
     "driver": null,
@@ -30,7 +30,7 @@
     "dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 22.4, 3D short 47.8%)."
+      "action": "Equity & macro orderly (Equity 22.0, 3D short 40.2%)."
     }
   },
   "data_quality": {
@@ -111,7 +111,7 @@
     "dark_pool": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Normal 3D short volume share on SPY (47.8%)."
+      "action": "Normal 3D short volume share on SPY (40.2%)."
     },
     "collateral": {
       "status": "STABLE",
@@ -121,7 +121,7 @@
     "equity_dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 22.4, 3D short 47.8%)."
+      "action": "Equity & macro orderly (Equity 22.0, 3D short 40.2%)."
     }
   },
   "pillars": {
@@ -136,22 +136,22 @@
     "crypto_leverage": {
       "score": 48,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2288.8,
-      "btc_24h_change_pct": -2.89,
-      "dvol_index": 64.0,
+      "btc_oi_mil": 2296.7,
+      "btc_24h_change_pct": -3.04,
+      "dvol_index": 63.9,
       "funding_stress": 8,
       "dvol_stress": 57,
-      "price_shock_stress": 11,
+      "price_shock_stress": 13,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "short_volume": {
-      "score": 6,
-      "spy_short_volume_ratio": 47.8,
-      "spy_short_volume_latest": 42.4,
+      "score": 0,
+      "spy_short_volume_ratio": 40.2,
+      "spy_short_volume_latest": 39.6,
       "spy_short_volume_days": 3,
-      "report_date": "20261222",
+      "report_date": "20261223",
       "fallback": false
     },
     "dollar_liquidity": {
@@ -166,9 +166,9 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 84,
-      "sec_8k_filings": 26,
-      "sec_8k_item_204": 8,
+      "score": 88,
+      "sec_8k_filings": 27,
+      "sec_8k_item_204": 9,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
@@ -193,22 +193,22 @@
     "crypto_247": {
       "score": 48,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2288.8,
-      "btc_24h_change_pct": -2.89,
-      "dvol_index": 64.0,
+      "btc_oi_mil": 2296.7,
+      "btc_24h_change_pct": -3.04,
+      "dvol_index": 63.9,
       "funding_stress": 8,
       "dvol_stress": 57,
-      "price_shock_stress": 11,
+      "price_shock_stress": 13,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "dark_pool_finra": {
-      "score": 6,
-      "spy_short_volume_ratio": 47.8,
-      "spy_short_volume_latest": 42.4,
+      "score": 0,
+      "spy_short_volume_ratio": 40.2,
+      "spy_short_volume_latest": 39.6,
       "spy_short_volume_days": 3,
-      "report_date": "20261222",
+      "report_date": "20261223",
       "fallback": false
     },
     "liquidity_plumbing": {
@@ -223,9 +223,9 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 84,
-      "sec_8k_filings": 26,
-      "sec_8k_item_204": 8,
+      "score": 88,
+      "sec_8k_filings": 27,
+      "sec_8k_item_204": 9,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
