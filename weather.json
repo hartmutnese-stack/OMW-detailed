@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-24 19:31 UTC",
-  "generated_at": "2026-12-24T19:31:02Z",
-  "valid_until": "2026-12-24T22:01:02Z",
+  "timestamp": "2026-12-24 19:45 UTC",
+  "generated_at": "2026-12-24T19:45:47Z",
+  "valid_until": "2026-12-24T22:15:47Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.0,
+  "run_duration_seconds": 4.7,
   "symbol": "⛅",
   "composite_score": 26,
   "composite_raw": 26.8,
@@ -106,7 +106,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Neutral baseline funding (+8.2% APR)."
+      "action": "Neutral baseline funding (+10.6% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -128,18 +128,18 @@
     "market_volatility": {
       "score": 13,
       "vix": 14.82,
-      "move_index": 82.74,
+      "move_index": 82.73,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_leverage": {
       "score": 51,
-      "btc_funding_apr": 8.2,
-      "btc_oi_mil": 2346.3,
-      "btc_24h_change_pct": 2.7,
-      "dvol_index": 65.2,
-      "funding_stress": 11,
+      "btc_funding_apr": 10.6,
+      "btc_oi_mil": 2338.8,
+      "btc_24h_change_pct": 2.66,
+      "dvol_index": 65.4,
+      "funding_stress": 8,
       "dvol_stress": 61,
       "price_shock_stress": 0,
       "fallback": false,
@@ -185,18 +185,18 @@
     "market_implied": {
       "score": 13,
       "vix": 14.82,
-      "move_index": 82.74,
+      "move_index": 82.73,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_247": {
       "score": 51,
-      "btc_funding_apr": 8.2,
-      "btc_oi_mil": 2346.3,
-      "btc_24h_change_pct": 2.7,
-      "dvol_index": 65.2,
-      "funding_stress": 11,
+      "btc_funding_apr": 10.6,
+      "btc_oi_mil": 2338.8,
+      "btc_24h_change_pct": 2.66,
+      "dvol_index": 65.4,
+      "funding_stress": 8,
       "dvol_stress": 61,
       "price_shock_stress": 0,
       "fallback": false,
