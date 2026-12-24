@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-24 11:15 UTC",
-  "generated_at": "2026-12-24T11:15:54Z",
-  "valid_until": "2026-12-24T13:45:54Z",
+  "timestamp": "2026-12-24 11:26 UTC",
+  "generated_at": "2026-12-24T11:26:09Z",
+  "valid_until": "2026-12-24T13:56:09Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 2.88,
+  "run_duration_seconds": 3.51,
   "symbol": "⛅",
   "composite_score": 26,
   "composite_raw": 26.2,
@@ -75,8 +75,7 @@
       "detail": "4/6 articles usable"
     },
     "cbp": {
-      "status": "CLOSED",
-      "detail": "Laredo feed reachable; no delay value"
+      "status": "OK"
     }
   },
   "transition": {
@@ -128,7 +127,7 @@
   "pillars": {
     "market_volatility": {
       "score": 16,
-      "vix": 15.61,
+      "vix": 15.58,
       "move_index": 85.05,
       "fallback": false,
       "vix_fallback": false,
@@ -137,9 +136,9 @@
     "crypto_leverage": {
       "score": 45,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2360.5,
-      "btc_24h_change_pct": 2.15,
-      "dvol_index": 62.7,
+      "btc_oi_mil": 2360.4,
+      "btc_24h_change_pct": 2.28,
+      "dvol_index": 62.8,
       "funding_stress": 8,
       "dvol_stress": 54,
       "price_shock_stress": 0,
@@ -177,15 +176,15 @@
       "score": 14,
       "wiki_z": 0.98,
       "wiki_articles_ok": 4,
-      "border_wait_m": null,
-      "border_state": "CLOSED",
+      "border_wait_m": 0,
+      "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
     },
     "market_implied": {
       "score": 16,
-      "vix": 15.61,
+      "vix": 15.58,
       "move_index": 85.05,
       "fallback": false,
       "vix_fallback": false,
@@ -194,9 +193,9 @@
     "crypto_247": {
       "score": 45,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2360.5,
-      "btc_24h_change_pct": 2.15,
-      "dvol_index": 62.7,
+      "btc_oi_mil": 2360.4,
+      "btc_24h_change_pct": 2.28,
+      "dvol_index": 62.8,
       "funding_stress": 8,
       "dvol_stress": 54,
       "price_shock_stress": 0,
@@ -234,8 +233,8 @@
       "score": 14,
       "wiki_z": 0.98,
       "wiki_articles_ok": 4,
-      "border_wait_m": null,
-      "border_state": "CLOSED",
+      "border_wait_m": 0,
+      "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
