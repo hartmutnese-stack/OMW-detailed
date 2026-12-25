@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-25 06:30 UTC",
-  "generated_at": "2026-12-25T06:30:57Z",
-  "valid_until": "2026-12-25T09:00:57Z",
+  "timestamp": "2026-12-25 06:45 UTC",
+  "generated_at": "2026-12-25T06:45:45Z",
+  "valid_until": "2026-12-25T09:15:45Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.27,
+  "run_duration_seconds": 3.82,
   "symbol": "⛅",
   "composite_score": 25,
   "composite_raw": 25.8,
@@ -137,7 +137,7 @@
     "crypto_leverage": {
       "score": 47,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2394.6,
+      "btc_oi_mil": 2390.6,
       "btc_24h_change_pct": 3.94,
       "dvol_index": 63.5,
       "funding_stress": 8,
@@ -194,7 +194,7 @@
     "crypto_247": {
       "score": 47,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2394.6,
+      "btc_oi_mil": 2390.6,
       "btc_24h_change_pct": 3.94,
       "dvol_index": 63.5,
       "funding_stress": 8,
