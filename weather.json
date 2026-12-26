@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-26 01:55 UTC",
-  "generated_at": "2026-12-26T01:55:14Z",
-  "valid_until": "2026-12-26T04:25:14Z",
+  "timestamp": "2026-12-26 02:01 UTC",
+  "generated_at": "2026-12-26T02:01:14Z",
+  "valid_until": "2026-12-26T04:31:14Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 5.05,
+  "run_duration_seconds": 6.19,
   "symbol": "☀️",
   "composite_score": 24,
   "composite_raw": 24.5,
@@ -107,7 +107,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+1.4% APR)."
+      "action": "Moderate derivatives bias (-1.0% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -136,11 +136,11 @@
     },
     "crypto_leverage": {
       "score": 37,
-      "btc_funding_apr": 1.4,
-      "btc_oi_mil": 2455.3,
-      "btc_24h_change_pct": 0.89,
-      "dvol_index": 58.9,
-      "funding_stress": 19,
+      "btc_funding_apr": -1.0,
+      "btc_oi_mil": 2458.8,
+      "btc_24h_change_pct": 0.95,
+      "dvol_index": 58.8,
+      "funding_stress": 22,
       "dvol_stress": 44,
       "price_shock_stress": 0,
       "fallback": false,
@@ -193,11 +193,11 @@
     },
     "crypto_247": {
       "score": 37,
-      "btc_funding_apr": 1.4,
-      "btc_oi_mil": 2455.3,
-      "btc_24h_change_pct": 0.89,
-      "dvol_index": 58.9,
-      "funding_stress": 19,
+      "btc_funding_apr": -1.0,
+      "btc_oi_mil": 2458.8,
+      "btc_24h_change_pct": 0.95,
+      "dvol_index": 58.8,
+      "funding_stress": 22,
       "dvol_stress": 44,
       "price_shock_stress": 0,
       "fallback": false,
