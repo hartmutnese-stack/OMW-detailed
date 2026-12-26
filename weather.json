@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-26 15:15 UTC",
-  "generated_at": "2026-12-26T15:15:44Z",
-  "valid_until": "2026-12-26T17:45:44Z",
+  "timestamp": "2026-12-26 15:31 UTC",
+  "generated_at": "2026-12-26T15:31:01Z",
+  "valid_until": "2026-12-26T18:01:01Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 4.07,
+  "run_duration_seconds": 4.34,
   "symbol": "⛅",
   "composite_score": 25,
-  "composite_raw": 25.5,
-  "composite_weighted": 25.5,
+  "composite_raw": 25.9,
+  "composite_weighted": 25.9,
   "storm_floor": 1.0,
   "storm_floor_active": false,
   "storm_driver": null,
@@ -18,9 +18,9 @@
   "desc": "Operational noise within standard ranges. No immediate systemic fracture.",
   "color": "#ffcc00",
   "equity_regime": {
-    "score": 21,
-    "score_raw": 21.62,
-    "weighted": 21.62,
+    "score": 22,
+    "score_raw": 22.12,
+    "weighted": 22.12,
     "floor": 0,
     "floor_active": false,
     "driver": null,
@@ -30,7 +30,7 @@
     "dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 21.6, 3D short 40.4%)."
+      "action": "Equity & macro orderly (Equity 22.1, 3D short 40.4%)."
     }
   },
   "data_quality": {
@@ -121,7 +121,7 @@
     "equity_dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 21.6, 3D short 40.4%)."
+      "action": "Equity & macro orderly (Equity 22.1, 3D short 40.4%)."
     }
   },
   "pillars": {
@@ -136,9 +136,9 @@
     "crypto_leverage": {
       "score": 41,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2462.0,
-      "btc_24h_change_pct": 0.33,
-      "dvol_index": 60.9,
+      "btc_oi_mil": 2466.2,
+      "btc_24h_change_pct": 0.31,
+      "dvol_index": 60.8,
       "funding_stress": 8,
       "dvol_stress": 49,
       "price_shock_stress": 0,
@@ -173,10 +173,10 @@
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 27,
+      "score": 31,
       "wiki_z": 1.74,
       "wiki_articles_ok": 4,
-      "border_wait_m": 20,
+      "border_wait_m": 30,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
@@ -193,9 +193,9 @@
     "crypto_247": {
       "score": 41,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2462.0,
-      "btc_24h_change_pct": 0.33,
-      "dvol_index": 60.9,
+      "btc_oi_mil": 2466.2,
+      "btc_24h_change_pct": 0.31,
+      "dvol_index": 60.8,
       "funding_stress": 8,
       "dvol_stress": 49,
       "price_shock_stress": 0,
@@ -230,10 +230,10 @@
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 27,
+      "score": 31,
       "wiki_z": 1.74,
       "wiki_articles_ok": 4,
-      "border_wait_m": 20,
+      "border_wait_m": 30,
       "border_state": "OBSERVED",
       "fallback": false,
       "wiki_fallback": false,
