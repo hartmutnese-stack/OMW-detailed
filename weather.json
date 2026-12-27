@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-27 01:01 UTC",
-  "generated_at": "2026-12-27T01:01:12Z",
-  "valid_until": "2026-12-27T03:31:12Z",
+  "timestamp": "2026-12-27 01:15 UTC",
+  "generated_at": "2026-12-27T01:15:46Z",
+  "valid_until": "2026-12-27T03:45:46Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 5.16,
+  "run_duration_seconds": 2.88,
   "symbol": "⛅",
   "composite_score": 28,
-  "composite_raw": 28.1,
-  "composite_weighted": 28.1,
-  "storm_floor": 2.0,
+  "composite_raw": 28.3,
+  "composite_weighted": 28.3,
+  "storm_floor": 3.0,
   "storm_floor_active": false,
   "storm_driver": null,
   "display_score": 28,
@@ -75,7 +75,8 @@
       "detail": "4/6 articles usable"
     },
     "cbp": {
-      "status": "OK"
+      "status": "CLOSED",
+      "detail": "Laredo feed reachable; no delay value"
     }
   },
   "transition": {
@@ -94,7 +95,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 42 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 43 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -106,7 +107,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Neutral baseline funding (+9.9% APR)."
+      "action": "Moderate derivatives bias (+7.1% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -134,13 +135,13 @@
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 42,
-      "btc_funding_apr": 9.9,
-      "btc_oi_mil": 2528.0,
-      "btc_24h_change_pct": -1.4,
-      "dvol_index": 61.2,
-      "funding_stress": 9,
-      "dvol_stress": 50,
+      "score": 43,
+      "btc_funding_apr": 7.1,
+      "btc_oi_mil": 2514.7,
+      "btc_24h_change_pct": -1.32,
+      "dvol_index": 61.5,
+      "funding_stress": 12,
+      "dvol_stress": 51,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
@@ -176,8 +177,8 @@
       "score": 51,
       "wiki_z": 3.45,
       "wiki_articles_ok": 4,
-      "border_wait_m": 15,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
@@ -191,13 +192,13 @@
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 42,
-      "btc_funding_apr": 9.9,
-      "btc_oi_mil": 2528.0,
-      "btc_24h_change_pct": -1.4,
-      "dvol_index": 61.2,
-      "funding_stress": 9,
-      "dvol_stress": 50,
+      "score": 43,
+      "btc_funding_apr": 7.1,
+      "btc_oi_mil": 2514.7,
+      "btc_24h_change_pct": -1.32,
+      "dvol_index": 61.5,
+      "funding_stress": 12,
+      "dvol_stress": 51,
       "price_shock_stress": 0,
       "fallback": false,
       "hl_fallback": false,
@@ -233,8 +234,8 @@
       "score": 51,
       "wiki_z": 3.45,
       "wiki_articles_ok": 4,
-      "border_wait_m": 15,
-      "border_state": "OBSERVED",
+      "border_wait_m": null,
+      "border_state": "CLOSED",
       "fallback": false,
       "wiki_fallback": false,
       "cbp_fallback": false
