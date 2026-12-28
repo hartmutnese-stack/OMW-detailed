@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-28 10:31 UTC",
-  "generated_at": "2026-12-28T10:31:02Z",
-  "valid_until": "2026-12-28T13:01:02Z",
+  "timestamp": "2026-12-28 10:45 UTC",
+  "generated_at": "2026-12-28T10:45:47Z",
+  "valid_until": "2026-12-28T13:15:47Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.69,
+  "run_duration_seconds": 4.79,
   "symbol": "⛅",
   "composite_score": 31,
   "composite_raw": 31.2,
@@ -107,7 +107,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Moderate derivatives bias (+6.5% APR)."
+      "action": "Moderate derivatives bias (+5.8% APR)."
     },
     "dark_pool": {
       "status": "NOMINAL",
@@ -128,7 +128,7 @@
   "pillars": {
     "market_volatility": {
       "score": 18,
-      "vix": 17.09,
+      "vix": 17.14,
       "move_index": 82.73,
       "fallback": false,
       "vix_fallback": false,
@@ -136,13 +136,13 @@
     },
     "crypto_leverage": {
       "score": 51,
-      "btc_funding_apr": 6.5,
-      "btc_oi_mil": 2463.0,
-      "btc_24h_change_pct": -3.13,
-      "dvol_index": 64.8,
-      "funding_stress": 13,
+      "btc_funding_apr": 5.8,
+      "btc_oi_mil": 2460.5,
+      "btc_24h_change_pct": -3.26,
+      "dvol_index": 65.0,
+      "funding_stress": 14,
       "dvol_stress": 60,
-      "price_shock_stress": 14,
+      "price_shock_stress": 15,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -185,7 +185,7 @@
     },
     "market_implied": {
       "score": 18,
-      "vix": 17.09,
+      "vix": 17.14,
       "move_index": 82.73,
       "fallback": false,
       "vix_fallback": false,
@@ -193,13 +193,13 @@
     },
     "crypto_247": {
       "score": 51,
-      "btc_funding_apr": 6.5,
-      "btc_oi_mil": 2463.0,
-      "btc_24h_change_pct": -3.13,
-      "dvol_index": 64.8,
-      "funding_stress": 13,
+      "btc_funding_apr": 5.8,
+      "btc_oi_mil": 2460.5,
+      "btc_24h_change_pct": -3.26,
+      "dvol_index": 65.0,
+      "funding_stress": 14,
       "dvol_stress": 60,
-      "price_shock_stress": 14,
+      "price_shock_stress": 15,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
