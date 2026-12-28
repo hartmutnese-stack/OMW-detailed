@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-28 22:15 UTC",
-  "generated_at": "2026-12-28T22:15:46Z",
-  "valid_until": "2026-12-29T00:45:46Z",
+  "timestamp": "2026-12-28 22:31 UTC",
+  "generated_at": "2026-12-28T22:31:20Z",
+  "valid_until": "2026-12-29T01:01:20Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 2.7,
+  "run_duration_seconds": 5.23,
   "symbol": "⛅",
   "composite_score": 29,
   "composite_raw": 29.4,
@@ -30,7 +30,7 @@
     "dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 26.2, 3D short 40.4%)."
+      "action": "Equity & macro orderly (Equity 26.2, 3D short 44.5%)."
     }
   },
   "data_quality": {
@@ -111,7 +111,7 @@
     "dark_pool": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Normal 3D short volume share on SPY (40.4%)."
+      "action": "Normal 3D short volume share on SPY (44.5%)."
     },
     "collateral": {
       "status": "STABLE",
@@ -121,7 +121,7 @@
     "equity_dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 26.2, 3D short 40.4%)."
+      "action": "Equity & macro orderly (Equity 26.2, 3D short 44.5%)."
     }
   },
   "pillars": {
@@ -136,22 +136,22 @@
     "crypto_leverage": {
       "score": 42,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2539.6,
-      "btc_24h_change_pct": -2.4,
-      "dvol_index": 61.2,
+      "btc_oi_mil": 2542.4,
+      "btc_24h_change_pct": -2.21,
+      "dvol_index": 61.3,
       "funding_stress": 8,
       "dvol_stress": 50,
-      "price_shock_stress": 4,
+      "price_shock_stress": 2,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "short_volume": {
       "score": 0,
-      "spy_short_volume_ratio": 40.4,
-      "spy_short_volume_latest": 39.3,
+      "spy_short_volume_ratio": 44.5,
+      "spy_short_volume_latest": 54.5,
       "spy_short_volume_days": 3,
-      "report_date": "20261224",
+      "report_date": "20261228",
       "fallback": false
     },
     "dollar_liquidity": {
@@ -193,22 +193,22 @@
     "crypto_247": {
       "score": 42,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2539.6,
-      "btc_24h_change_pct": -2.4,
-      "dvol_index": 61.2,
+      "btc_oi_mil": 2542.4,
+      "btc_24h_change_pct": -2.21,
+      "dvol_index": 61.3,
       "funding_stress": 8,
       "dvol_stress": 50,
-      "price_shock_stress": 4,
+      "price_shock_stress": 2,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
     },
     "dark_pool_finra": {
       "score": 0,
-      "spy_short_volume_ratio": 40.4,
-      "spy_short_volume_latest": 39.3,
+      "spy_short_volume_ratio": 44.5,
+      "spy_short_volume_latest": 54.5,
       "spy_short_volume_days": 3,
-      "report_date": "20261224",
+      "report_date": "20261228",
       "fallback": false
     },
     "liquidity_plumbing": {
