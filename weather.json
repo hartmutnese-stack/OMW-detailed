@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-30 16:15 UTC",
-  "generated_at": "2026-12-30T16:15:46Z",
-  "valid_until": "2026-12-30T18:45:46Z",
+  "timestamp": "2026-12-30 16:31 UTC",
+  "generated_at": "2026-12-30T16:31:04Z",
+  "valid_until": "2026-12-30T19:01:04Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 3.58,
+  "run_duration_seconds": 4.33,
   "symbol": "⛅",
   "composite_score": 28,
-  "composite_raw": 28.65,
-  "composite_weighted": 28.65,
+  "composite_raw": 28.1,
+  "composite_weighted": 28.1,
   "storm_floor": 0,
   "storm_floor_active": false,
   "storm_driver": null,
@@ -18,9 +18,9 @@
   "desc": "Operational noise within standard ranges. No immediate systemic fracture.",
   "color": "#ffcc00",
   "equity_regime": {
-    "score": 26,
-    "score_raw": 26.06,
-    "weighted": 26.06,
+    "score": 25,
+    "score_raw": 25.38,
+    "weighted": 25.38,
     "floor": 0,
     "floor_active": false,
     "driver": null,
@@ -30,7 +30,7 @@
     "dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 26.1, 3D short 52.4%)."
+      "action": "Equity & macro orderly (Equity 25.4, 3D short 52.4%)."
     }
   },
   "data_quality": {
@@ -94,7 +94,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%). Return band active (overall 28.6 >= 28, crypto 39 >= 35).",
+      "action": "Reference: wider grid bands (+15-25%). Return band active (overall 28.1 >= 28, crypto 39 >= 35).",
       "hysteresis": true,
       "confirmed_runs": 0
     },
@@ -106,7 +106,7 @@
     "crypto_perps": {
       "status": "NOMINAL",
       "color": "#00ff66",
-      "action": "Neutral baseline funding (+9.1% APR)."
+      "action": "Neutral baseline funding (+10.0% APR)."
     },
     "dark_pool": {
       "status": "ELEVATED",
@@ -121,25 +121,25 @@
     "equity_dip_buying": {
       "status": "FAVORABLE",
       "color": "#00ff66",
-      "action": "Equity & macro orderly (Equity 26.1, 3D short 52.4%)."
+      "action": "Equity & macro orderly (Equity 25.4, 3D short 52.4%)."
     }
   },
   "pillars": {
     "market_volatility": {
-      "score": 20,
-      "vix": 15.99,
-      "move_index": 89.66,
+      "score": 21,
+      "vix": 16.25,
+      "move_index": 89.65,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_leverage": {
       "score": 39,
-      "btc_funding_apr": 9.1,
-      "btc_oi_mil": 2595.3,
-      "btc_24h_change_pct": 1.52,
+      "btc_funding_apr": 10.0,
+      "btc_oi_mil": 2605.2,
+      "btc_24h_change_pct": 1.5,
       "dvol_index": 60.0,
-      "funding_stress": 10,
+      "funding_stress": 9,
       "dvol_stress": 47,
       "price_shock_stress": 0,
       "fallback": false,
@@ -166,8 +166,8 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 49,
-      "sec_8k_filings": 18,
+      "score": 44,
+      "sec_8k_filings": 17,
       "sec_8k_item_204": 7,
       "sec_8k_item_204_complete": true,
       "fallback": false
@@ -183,20 +183,20 @@
       "cbp_fallback": false
     },
     "market_implied": {
-      "score": 20,
-      "vix": 15.99,
-      "move_index": 89.66,
+      "score": 21,
+      "vix": 16.25,
+      "move_index": 89.65,
       "fallback": false,
       "vix_fallback": false,
       "move_fallback": false
     },
     "crypto_247": {
       "score": 39,
-      "btc_funding_apr": 9.1,
-      "btc_oi_mil": 2595.3,
-      "btc_24h_change_pct": 1.52,
+      "btc_funding_apr": 10.0,
+      "btc_oi_mil": 2605.2,
+      "btc_24h_change_pct": 1.5,
       "dvol_index": 60.0,
-      "funding_stress": 10,
+      "funding_stress": 9,
       "dvol_stress": 47,
       "price_shock_stress": 0,
       "fallback": false,
@@ -223,8 +223,8 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 49,
-      "sec_8k_filings": 18,
+      "score": 44,
+      "sec_8k_filings": 17,
       "sec_8k_item_204": 7,
       "sec_8k_item_204_complete": true,
       "fallback": false
