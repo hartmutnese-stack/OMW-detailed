@@ -1,7 +1,7 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.8.1
- 2026-12-30 23:15 UTC // COMPLETE // VALID UNTIL 2026-12-31T01:45:46Z
+ 2026-12-30 23:31 UTC // COMPLETE // VALID UNTIL 2026-12-31T02:01:00Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
