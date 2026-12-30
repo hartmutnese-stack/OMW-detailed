@@ -1,13 +1,13 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.8.1
- 2026-12-30 19:15 UTC // COMPLETE // VALID UNTIL 2026-12-30T21:45:49Z
+ 2026-12-30 19:30 UTC // COMPLETE // VALID UNTIL 2026-12-30T22:00:59Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
  NOTICE: Purely heuristic. Not an investment signal, solicitation, or advice.
 
- OVERALL STATUS : SCATTERED CLOUDS [Score: 29/100]
+ OVERALL STATUS : SCATTERED CLOUDS [Score: 30/100]
  EQUITY REGIME  : SCATTERED CLOUDS [Score: 27/100 | Equity Dip: FAVORABLE]
  DATA QUALITY   : HIGH [100/100]
  CURRENT REGIME : Operational noise within standard ranges. No immediate systemic fracture.
@@ -15,14 +15,14 @@
  --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---
  [*] GRID BOTS    : CAUTION -> Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 40 >= 40).
  [*] DIP BUYING   : FAVORABLE -> Orderly pullbacks. Liquidity supports absorption.
- [*] EQUITY DIP   : FAVORABLE -> Equity & macro orderly (Equity 27.3, 3D short 52.4%).
+ [*] EQUITY DIP   : FAVORABLE -> Equity & macro orderly (Equity 27.6, 3D short 52.4%).
  [*] CRYPTO PERPS : NOMINAL -> Neutral baseline funding (+11.0% APR).
  [*] SHORT VOLUME : ELEVATED -> Elevated 3D short volume share on SPY (52.4%).
  [*] COLLATERAL   : STABLE -> No meaningful central bank swap operations.
 
  --- 6 PILLARS ---
- [1] Market Volatility : Score 22/100 (VIX: 17.04 | MOVE: 89.71)
- [2] Crypto Leverage   : Score 40/100 (Funding: +11.0% APR | DVOL: 60.5% | BTC 24h: +0.8%)
+ [1] Market Volatility : Score 23/100 (VIX: 17.1 | MOVE: 89.71)
+ [2] Crypto Leverage   : Score 40/100 (Funding: +11.0% APR | DVOL: 60.6% | BTC 24h: +1.0%)
  [3] Short Volume      : Score 30/100 (3D avg: 52.4% | latest: 63.4% (20261229))
  [4] Dollar Liquidity  : Score 9/100 (TGA: $947.6B (+31.4B) | Swaps: $0.0B)
  [5] Credit Stress     : Score 53/100 (Filings: 19)
