@@ -1,7 +1,7 @@
 
 ======================================================================
  OPEN MARKET WEATHER OBSERVATORY // HYBRID MACRO & CRYPTO // v3.8.1
- 2026-12-30 20:15 UTC // COMPLETE // VALID UNTIL 2026-12-30T22:45:48Z
+ 2026-12-30 20:31 UTC // COMPLETE // VALID UNTIL 2026-12-30T23:01:06Z
 ======================================================================
 
  SCOPE: Experimental rule-based macro regime observer.
@@ -13,7 +13,7 @@
  CURRENT REGIME : Operational noise within standard ranges. No immediate systemic fracture.
 
  --- OPERATIONAL POSTURE (RULE-BASED REFERENCE HEURISTICS) ---
- [*] GRID BOTS    : CAUTION -> Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 40 >= 40).
+ [*] GRID BOTS    : CAUTION -> Reference: wider grid bands (+15-25%). Return band active (overall 30.6 >= 28, crypto 39 >= 35).
  [*] DIP BUYING   : FAVORABLE -> Orderly pullbacks. Liquidity supports absorption.
  [*] EQUITY DIP   : FAVORABLE -> Equity & macro orderly (Equity 28.5, 3D short 52.4%).
  [*] CRYPTO PERPS : NOMINAL -> Neutral baseline funding (+11.0% APR).
@@ -21,12 +21,12 @@
  [*] COLLATERAL   : STABLE -> No meaningful central bank swap operations.
 
  --- 6 PILLARS ---
- [1] Market Volatility : Score 23/100 (VIX: 17.2 | MOVE: 89.72)
- [2] Crypto Leverage   : Score 40/100 (Funding: +11.0% APR | DVOL: 60.3% | BTC 24h: +1.1%)
+ [1] Market Volatility : Score 23/100 (VIX: 17.4 | MOVE: 89.71)
+ [2] Crypto Leverage   : Score 39/100 (Funding: +11.0% APR | DVOL: 60.2% | BTC 24h: +0.9%)
  [3] Short Volume      : Score 30/100 (3D avg: 52.4% | latest: 63.4% (20261229))
  [4] Dollar Liquidity  : Score 9/100 (TGA: $947.6B (+31.4B) | Swaps: $0.0B)
  [5] Credit Stress     : Score 58/100 (Filings: 20)
- [6] Odds and Ends     : Score 32/100 (Wiki Z: +2.19 | Border: 5m)
+ [6] Odds and Ends     : Score 32/100 (Wiki Z: +2.19 | Border: 10m)
 
  API: curl -sL https://omw.hartmut-nese.workers.dev/weather.json
  REPO: https://github.com/hartmutnese-stack/OMW-detailed
