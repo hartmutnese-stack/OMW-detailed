@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2026-12-30 00:15 UTC",
-  "generated_at": "2026-12-30T00:15:49Z",
-  "valid_until": "2026-12-30T02:45:49Z",
+  "timestamp": "2026-12-30 00:30 UTC",
+  "generated_at": "2026-12-30T00:30:57Z",
+  "valid_until": "2026-12-30T03:00:57Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 6.59,
+  "run_duration_seconds": 4.23,
   "symbol": "⛅",
   "composite_score": 27,
   "composite_raw": 27.9,
@@ -88,7 +88,7 @@
     "recovery_target": null,
     "status_changed": false,
     "market_status": "CAUTION",
-    "clean_runs": 1
+    "clean_runs": 2
   },
   "tactical_posture": {
     "grid_bots": {
@@ -136,9 +136,9 @@
     "crypto_leverage": {
       "score": 40,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2666.9,
-      "btc_24h_change_pct": -1.98,
-      "dvol_index": 60.4,
+      "btc_oi_mil": 2661.1,
+      "btc_24h_change_pct": -1.81,
+      "dvol_index": 60.3,
       "funding_stress": 8,
       "dvol_stress": 48,
       "price_shock_stress": 0,
@@ -193,9 +193,9 @@
     "crypto_247": {
       "score": 40,
       "btc_funding_apr": 11.0,
-      "btc_oi_mil": 2666.9,
-      "btc_24h_change_pct": -1.98,
-      "dvol_index": 60.4,
+      "btc_oi_mil": 2661.1,
+      "btc_24h_change_pct": -1.81,
+      "dvol_index": 60.3,
       "funding_stress": 8,
       "dvol_stress": 48,
       "price_shock_stress": 0,
