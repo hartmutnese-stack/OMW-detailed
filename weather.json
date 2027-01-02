@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "version": "3.8.1",
-  "timestamp": "2027-01-01 23:45 UTC",
-  "generated_at": "2027-01-01T23:45:44Z",
-  "valid_until": "2027-01-02T02:15:44Z",
+  "timestamp": "2027-01-02 00:01 UTC",
+  "generated_at": "2027-01-02T00:01:09Z",
+  "valid_until": "2027-01-02T02:31:09Z",
   "run_status": "COMPLETE",
-  "run_duration_seconds": 2.79,
+  "run_duration_seconds": 7.96,
   "symbol": "⛅",
-  "composite_score": 38,
-  "composite_raw": 38.65,
-  "composite_weighted": 38.65,
-  "storm_floor": 6.0,
+  "composite_score": 33,
+  "composite_raw": 33.25,
+  "composite_weighted": 33.25,
+  "storm_floor": 3.0,
   "storm_floor_active": false,
   "storm_driver": null,
-  "display_score": 38,
+  "display_score": 33,
   "status": "SCATTERED CLOUDS",
   "desc": "Operational noise within standard ranges. No immediate systemic fracture.",
   "color": "#ffcc00",
   "equity_regime": {
-    "score": 36,
-    "score_raw": 36.81,
-    "weighted": 36.81,
+    "score": 30,
+    "score_raw": 30.81,
+    "weighted": 30.81,
     "floor": 0,
     "floor_active": false,
     "driver": null,
@@ -95,7 +95,7 @@
     "grid_bots": {
       "status": "CAUTION",
       "color": "#ffcc00",
-      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (overall 38.6 >= 35, crypto 46 >= 40).",
+      "action": "Reference: wider grid bands (+15-25%), smaller sizes or leverage (crypto 43 >= 40).",
       "hysteresis": false,
       "confirmed_runs": 0
     },
@@ -105,9 +105,9 @@
       "action": "Support looks fragile; falling-knife risk is elevated."
     },
     "crypto_perps": {
-      "status": "HEAVY SHORT",
-      "color": "#ff6600",
-      "action": "Negative perp funding (-8.8% APR). Potential short squeeze."
+      "status": "NOMINAL",
+      "color": "#00ff66",
+      "action": "Moderate derivatives bias (-2.6% APR)."
     },
     "dark_pool": {
       "status": "ELEVATED",
@@ -135,14 +135,14 @@
       "move_fallback": false
     },
     "crypto_leverage": {
-      "score": 46,
-      "btc_funding_apr": -8.8,
-      "btc_oi_mil": 2557.1,
-      "btc_24h_change_pct": -4.1,
-      "dvol_index": 62.9,
-      "funding_stress": 35,
-      "dvol_stress": 55,
-      "price_shock_stress": 26,
+      "score": 43,
+      "btc_funding_apr": -2.6,
+      "btc_oi_mil": 2528.5,
+      "btc_24h_change_pct": -4.25,
+      "dvol_index": 61.5,
+      "funding_stress": 24,
+      "dvol_stress": 51,
+      "price_shock_stress": 28,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -167,15 +167,15 @@
       "swaps_fallback": false
     },
     "credit_stress": {
-      "score": 66,
-      "sec_8k_filings": 22,
-      "sec_8k_item_204": 6,
+      "score": 40,
+      "sec_8k_filings": 16,
+      "sec_8k_item_204": 5,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
     "odds_and_ends": {
-      "score": 15,
-      "wiki_z": 1.06,
+      "score": 6,
+      "wiki_z": 0.46,
       "wiki_articles_ok": 4,
       "border_wait_m": null,
       "border_state": "CLOSED",
@@ -192,14 +192,14 @@
       "move_fallback": false
     },
     "crypto_247": {
-      "score": 46,
-      "btc_funding_apr": -8.8,
-      "btc_oi_mil": 2557.1,
-      "btc_24h_change_pct": -4.1,
-      "dvol_index": 62.9,
-      "funding_stress": 35,
-      "dvol_stress": 55,
-      "price_shock_stress": 26,
+      "score": 43,
+      "btc_funding_apr": -2.6,
+      "btc_oi_mil": 2528.5,
+      "btc_24h_change_pct": -4.25,
+      "dvol_index": 61.5,
+      "funding_stress": 24,
+      "dvol_stress": 51,
+      "price_shock_stress": 28,
       "fallback": false,
       "hl_fallback": false,
       "dvol_fallback": false
@@ -224,15 +224,15 @@
       "swaps_fallback": false
     },
     "credit_statutory": {
-      "score": 66,
-      "sec_8k_filings": 22,
-      "sec_8k_item_204": 6,
+      "score": 40,
+      "sec_8k_filings": 16,
+      "sec_8k_item_204": 5,
       "sec_8k_item_204_complete": true,
       "fallback": false
     },
     "cognitive_physical": {
-      "score": 15,
-      "wiki_z": 1.06,
+      "score": 6,
+      "wiki_z": 0.46,
       "wiki_articles_ok": 4,
       "border_wait_m": null,
       "border_state": "CLOSED",
